@@ -1,0 +1,752 @@
+{
+  "candidate_package_version": "0.7.0",
+  "compiled_axiom_policy": {
+    "allowlist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "result": "RELEASE_WIDE_PASS",
+    "root": "MathlibAnnex"
+  },
+  "current_qualification": {
+    "commit": "3c2972cc37ae93ef82f302e570926e2d6d4ea593",
+    "tree": "4f2e52d320b44c292ebef417b289ee6782aa699c",
+    "run": 47503974874,
+    "attempt": 1,
+    "job": 145624005409,
+    "receipt_sha256": "9ca8a79950529e40821a724741ce9686c33f15cfec1e5245300b3811c6de1998",
+    "state": "OWNER_FINAL_PASS"
+  },
+  "dependency_lock": {
+    "bytes": 3163,
+    "path": "lake-manifest.json",
+    "sha256": "0160fed451d167ce527e31575f2ec27210fc81b20a038709de22d7bc6b4d18a3"
+  },
+  "digest_encoding": {
+    "algorithm": "SHA-256",
+    "direct_root_digest": "canonical JSON of direct_project_modules",
+    "json": "UTF-8, sorted object keys, compact separators, Unicode unescaped, trailing LF",
+    "resolved_closure_digest": "canonical JSON of {modules: resolved_mathlibannex_import_closure, edges: resolved_import_edges}"
+  },
+  "direct_project_modules": [
+    "MathlibAnnex.Analysis.Normed.Plucker.ModelRigidityOfLE",
+    "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundary",
+    "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryCenters",
+    "MathlibAnnex.Analysis.Normed.Sphere.IsometryExtension",
+    "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryGroup",
+    "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryVolume"
+  ],
+  "direct_root_digest": "4ce315915fc0d1ab56766330f27694c2e7570c8232b19a613d637cc0deb191b6",
+  "display_name": "Convex boundary rigidity",
+  "entry_module": {
+    "bytes": 607,
+    "module": "MathlibAnnex.Projects.ConvexBoundaryRigidity",
+    "path": "MathlibAnnex/Projects/ConvexBoundaryRigidity.lean",
+    "sha256": "1e4a59d9e7c5ae34e7f381f310f61cee193bd744839ae99990c3c18aff44c607"
+  },
+  "entry_scope": "IMPORT_NAVIGATION_FACADE_NO_DECLARATIONS",
+  "excluded_module_roles": {
+    "AGGREGATE_ONLY": [
+      "MathlibAnnex"
+    ],
+    "AUDIT": [],
+    "FIXTURE": [],
+    "PROJECT_FACADE": [
+      "MathlibAnnex.Projects.ConvexBoundaryRigidity"
+    ],
+    "TEST": []
+  },
+  "formalization_source_state": "QUALIFIED_SOURCE_METADATA_PROJECTION",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "package_version": "0.7.0",
+  "project_slug": "convex-boundary-rigidity",
+  "publication_state": "PREPARED_FOR_EXACT_OWNER_DECISION",
+  "qualified_internal_version": "0.7.0",
+  "record_type": "MATHLIBANNEX_PROJECT_SOURCE_MANIFEST",
+  "resolved_closure_digest": "784e01971c08b0657d3d5f1aaa2ff7420fe3eda2430a6f8ecdb10115c95793d6",
+  "resolved_import_edges": {
+    "MathlibAnnex.Analysis.Calculus.BilipschitzOrientation": [
+      "MathlibAnnex.Analysis.Calculus.BilipschitzOrientation.Constancy"
+    ],
+    "MathlibAnnex.Analysis.Calculus.BilipschitzOrientation.Basic": [
+      "MathlibAnnex.Analysis.Normed.Operator.Determinant"
+    ],
+    "MathlibAnnex.Analysis.Calculus.BilipschitzOrientation.Constancy": [
+      "MathlibAnnex.Analysis.Calculus.BilipschitzOrientation.Piola",
+      "MathlibAnnex.Analysis.Distribution.WeakGradient"
+    ],
+    "MathlibAnnex.Analysis.Calculus.BilipschitzOrientation.Piola": [
+      "MathlibAnnex.Analysis.Calculus.BilipschitzOrientation.Basic",
+      "MathlibAnnex.MeasureTheory.Integral.MaximalMinor",
+      "MathlibAnnex.Analysis.Distribution.WeakGradient.Basic"
+    ],
+    "MathlibAnnex.Analysis.Calculus.FDeriv.Range": [
+      "MathlibAnnex.Analysis.Distribution.WeakGradient.Lipschitz",
+      "MathlibAnnex.LinearAlgebra.Matrix.MaximalMinorFactorization",
+      "MathlibAnnex.LinearAlgebra.Matrix.VolumeScaledMaximalMinor",
+      "MathlibAnnex.Analysis.Normed.Operator.FiniteSup"
+    ],
+    "MathlibAnnex.Analysis.Calculus.FDeriv.SeminormBound": [],
+    "MathlibAnnex.Analysis.Calculus.Mollification": [],
+    "MathlibAnnex.Analysis.Calculus.Piola": [],
+    "MathlibAnnex.Analysis.Convex.Body.Radial": [],
+    "MathlibAnnex.Analysis.Convex.BoundaryChord": [],
+    "MathlibAnnex.Analysis.Convex.CompactHull": [],
+    "MathlibAnnex.Analysis.Convex.ExtremeSupport": [
+      "MathlibAnnex.Analysis.Convex.CompactHull"
+    ],
+    "MathlibAnnex.Analysis.Convex.LexicographicSelection": [],
+    "MathlibAnnex.Analysis.Convex.PluckerBody": [
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Topology",
+      "MathlibAnnex.LinearAlgebra.Matrix.VolumeScaledMaximalMinor",
+      "MathlibAnnex.Analysis.Convex.CompactHull"
+    ],
+    "MathlibAnnex.Analysis.Convex.PluckerBody.Weighted": [
+      "MathlibAnnex.Analysis.Normed.Plucker.Weighted"
+    ],
+    "MathlibAnnex.Analysis.Distribution.Divergence": [
+      "MathlibAnnex.Analysis.Distribution.TestField"
+    ],
+    "MathlibAnnex.Analysis.Distribution.TestField": [],
+    "MathlibAnnex.Analysis.Distribution.WeakGradient": [
+      "MathlibAnnex.Analysis.Distribution.WeakGradient.Local"
+    ],
+    "MathlibAnnex.Analysis.Distribution.WeakGradient.Basic": [
+      "MathlibAnnex.Analysis.Distribution.Divergence",
+      "MathlibAnnex.MeasureTheory.Function.AEConstant"
+    ],
+    "MathlibAnnex.Analysis.Distribution.WeakGradient.Lipschitz": [
+      "MathlibAnnex.Analysis.Distribution.WeakGradient"
+    ],
+    "MathlibAnnex.Analysis.Distribution.WeakGradient.Local": [
+      "MathlibAnnex.Analysis.Distribution.WeakGradient.Basic"
+    ],
+    "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundary": [
+      "MathlibAnnex.Analysis.Convex.Body.Radial",
+      "MathlibAnnex.Analysis.Normed.Plucker.AlmostExtension",
+      "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryCoordinates",
+      "MathlibAnnex.Analysis.Normed.Plucker.NonexpansiveExtension"
+    ],
+    "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryCenters": [],
+    "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryCoordinates": [
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.BodyTransport",
+      "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryGeometry"
+    ],
+    "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryGeometry": [
+      "MathlibAnnex.Topology.MetricSpace.CompactIsometry",
+      "MathlibAnnex.Analysis.Convex.BoundaryChord",
+      "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.OpenConnected"
+    ],
+    "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryGroup": [
+      "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundary"
+    ],
+    "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryVolume": [
+      "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundary"
+    ],
+    "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.Local": [
+      "MathlibAnnex.Analysis.Normed.Affine.Reflection"
+    ],
+    "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.OpenConnected": [
+      "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.Local"
+    ],
+    "MathlibAnnex.Analysis.Normed.Affine.Reflection": [],
+    "MathlibAnnex.Analysis.Normed.Ball.VolumeRigidity": [],
+    "MathlibAnnex.Analysis.Normed.Dual.DeterminantFrame": [
+      "MathlibAnnex.LinearAlgebra.Matrix.MaximalMinor"
+    ],
+    "MathlibAnnex.Analysis.Normed.Dual.Satellite": [
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Transport",
+      "MathlibAnnex.Analysis.Normed.Dual.DeterminantFrame"
+    ],
+    "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm": [],
+    "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.BodyTransport": [
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Transport"
+    ],
+    "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Topology": [
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm"
+    ],
+    "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Transport": [
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Topology"
+    ],
+    "MathlibAnnex.Analysis.Normed.Operator.Determinant": [],
+    "MathlibAnnex.Analysis.Normed.Operator.FiniteRecovery": [
+      "MathlibAnnex.Analysis.Normed.Operator.PluckerSupport",
+      "MathlibAnnex.Analysis.Convex.PluckerBody",
+      "MathlibAnnex.Analysis.Convex.LexicographicSelection"
+    ],
+    "MathlibAnnex.Analysis.Normed.Operator.FiniteSup": [
+      "MathlibAnnex.Analysis.Normed.Dual.Satellite",
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Transport",
+      "MathlibAnnex.LinearAlgebra.Matrix.VolumeScaledMaximalMinor"
+    ],
+    "MathlibAnnex.Analysis.Normed.Operator.PluckerSupport": [
+      "MathlibAnnex.Analysis.Normed.Operator.FiniteSup",
+      "MathlibAnnex.LinearAlgebra.Matrix.VolumeScaledMaximalMinor",
+      "MathlibAnnex.LinearAlgebra.Matrix.MaximalMinor",
+      "MathlibAnnex.LinearAlgebra.Matrix.MaximalMinorFactorization"
+    ],
+    "MathlibAnnex.Analysis.Normed.Operator.SelectedMinor": [
+      "MathlibAnnex.LinearAlgebra.Matrix.MaximalMinor"
+    ],
+    "MathlibAnnex.Analysis.Normed.Plucker.AlmostExtension": [
+      "MathlibAnnex.Analysis.Normed.Plucker.ConvexBoundaryInvariance",
+      "MathlibAnnex.Analysis.Normed.Plucker.WeightedSupport",
+      "MathlibAnnex.MeasureTheory.Integral.ExtremePoint",
+      "MathlibAnnex.Analysis.Calculus.FDeriv.Range"
+    ],
+    "MathlibAnnex.Analysis.Normed.Plucker.Average": [
+      "MathlibAnnex.Analysis.Convex.PluckerBody",
+      "MathlibAnnex.Analysis.Calculus.FDeriv.SeminormBound"
+    ],
+    "MathlibAnnex.Analysis.Normed.Plucker.BodyInvariance": [
+      "MathlibAnnex.Analysis.Normed.Plucker.BoundaryExtension",
+      "MathlibAnnex.Analysis.Normed.Plucker.RadialAverage",
+      "MathlibAnnex.MeasureTheory.Integral.MaximalMinorBoundary",
+      "MathlibAnnex.Analysis.Convex.PluckerBody"
+    ],
+    "MathlibAnnex.Analysis.Normed.Plucker.BoundaryExtension": [
+      "MathlibAnnex.Analysis.Normed.Plucker.Average",
+      "MathlibAnnex.Analysis.Normed.Sphere.Basic",
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Transport"
+    ],
+    "MathlibAnnex.Analysis.Normed.Plucker.ConvexBoundaryAverage": [
+      "MathlibAnnex.Analysis.Convex.PluckerBody.Weighted",
+      "MathlibAnnex.Analysis.Normed.Plucker.Weighted",
+      "MathlibAnnex.Analysis.Calculus.FDeriv.SeminormBound",
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Transport"
+    ],
+    "MathlibAnnex.Analysis.Normed.Plucker.ConvexBoundaryInvariance": [
+      "MathlibAnnex.Analysis.Convex.PluckerBody.Weighted",
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.BodyTransport",
+      "MathlibAnnex.Analysis.Convex.Body.Radial",
+      "MathlibAnnex.Analysis.Normed.Plucker.ConvexBoundaryAverage",
+      "MathlibAnnex.MeasureTheory.Integral.MaximalMinorConvexBoundary",
+      "MathlibAnnex.Analysis.Calculus.BilipschitzOrientation"
+    ],
+    "MathlibAnnex.Analysis.Normed.Plucker.LimitRecovery": [
+      "MathlibAnnex.Analysis.Normed.Plucker.RecoveryCertificate",
+      "MathlibAnnex.Analysis.Normed.Ball.VolumeRigidity"
+    ],
+    "MathlibAnnex.Analysis.Normed.Plucker.ModelRigidity": [
+      "MathlibAnnex.Analysis.Normed.Plucker.LimitRecovery",
+      "MathlibAnnex.Analysis.Normed.Plucker.BodyInvariance",
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Transport"
+    ],
+    "MathlibAnnex.Analysis.Normed.Plucker.ModelRigidityOfLE": [
+      "MathlibAnnex.Analysis.Normed.Plucker.ModelRigidity"
+    ],
+    "MathlibAnnex.Analysis.Normed.Plucker.NonexpansiveExtension": [
+      "MathlibAnnex.Analysis.Normed.Plucker.AlmostExtension",
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.BodyTransport",
+      "MathlibAnnex.Analysis.Convex.BoundaryChord"
+    ],
+    "MathlibAnnex.Analysis.Normed.Plucker.RadialAverage": [
+      "MathlibAnnex.Analysis.Normed.Plucker.Average",
+      "MathlibAnnex.Analysis.Normed.Sphere.RadialJacobian",
+      "MathlibAnnex.LinearAlgebra.Matrix.MaximalMinor",
+      "MathlibAnnex.Analysis.Calculus.BilipschitzOrientation"
+    ],
+    "MathlibAnnex.Analysis.Normed.Plucker.RecoveryCertificate": [
+      "MathlibAnnex.Analysis.Normed.Operator.FiniteRecovery",
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Transport",
+      "MathlibAnnex.LinearAlgebra.Matrix.MaximalMinor",
+      "MathlibAnnex.LinearAlgebra.Matrix.MaximalMinorFactorization"
+    ],
+    "MathlibAnnex.Analysis.Normed.Plucker.Weighted": [
+      "MathlibAnnex.Analysis.Convex.PluckerBody"
+    ],
+    "MathlibAnnex.Analysis.Normed.Plucker.WeightedSupport": [
+      "MathlibAnnex.Analysis.Convex.PluckerBody.Weighted",
+      "MathlibAnnex.Analysis.Convex.ExtremeSupport",
+      "MathlibAnnex.Analysis.Normed.Operator.FiniteRecovery"
+    ],
+    "MathlibAnnex.Analysis.Normed.Sphere.Basic": [],
+    "MathlibAnnex.Analysis.Normed.Sphere.IsometryExtension": [
+      "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundary",
+      "MathlibAnnex.Analysis.Normed.Sphere.Basic",
+      "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryCenters"
+    ],
+    "MathlibAnnex.Analysis.Normed.Sphere.RadialBall": [
+      "MathlibAnnex.Analysis.Normed.Sphere.RadialExtension",
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Transport"
+    ],
+    "MathlibAnnex.Analysis.Normed.Sphere.RadialExtension": [
+      "MathlibAnnex.Analysis.Normed.Sphere.Basic"
+    ],
+    "MathlibAnnex.Analysis.Normed.Sphere.RadialJacobian": [
+      "MathlibAnnex.Analysis.Normed.Sphere.RadialBall",
+      "MathlibAnnex.MeasureTheory.Integral.MaximalMinor",
+      "MathlibAnnex.Analysis.Calculus.BilipschitzOrientation",
+      "MathlibAnnex.MeasureTheory.Measure.EquivalentSeminormBall"
+    ],
+    "MathlibAnnex.LinearAlgebra.Matrix.MaximalMinor": [],
+    "MathlibAnnex.LinearAlgebra.Matrix.MaximalMinorFactorization": [
+      "MathlibAnnex.LinearAlgebra.Matrix.MaximalMinor"
+    ],
+    "MathlibAnnex.LinearAlgebra.Matrix.VolumeScaledMaximalMinor": [
+      "MathlibAnnex.LinearAlgebra.Matrix.MaximalMinor",
+      "MathlibAnnex.MeasureTheory.Measure.EquivalentSeminormBall"
+    ],
+    "MathlibAnnex.MeasureTheory.Function.AEConstant": [],
+    "MathlibAnnex.MeasureTheory.Integral.DeterminantContinuity": [
+      "MathlibAnnex.Analysis.Normed.Operator.Determinant"
+    ],
+    "MathlibAnnex.MeasureTheory.Integral.ExtremePoint": [],
+    "MathlibAnnex.MeasureTheory.Integral.MaximalMinor": [
+      "MathlibAnnex.Analysis.Calculus.Piola",
+      "MathlibAnnex.Analysis.Calculus.Mollification",
+      "MathlibAnnex.Analysis.Normed.Operator.SelectedMinor",
+      "MathlibAnnex.MeasureTheory.Integral.DeterminantContinuity"
+    ],
+    "MathlibAnnex.MeasureTheory.Integral.MaximalMinorBoundary": [
+      "MathlibAnnex.MeasureTheory.Integral.MaximalMinor"
+    ],
+    "MathlibAnnex.MeasureTheory.Integral.MaximalMinorConvexBoundary": [
+      "MathlibAnnex.MeasureTheory.Integral.MaximalMinor"
+    ],
+    "MathlibAnnex.MeasureTheory.Measure.EquivalentSeminormBall": [
+      "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Topology"
+    ],
+    "MathlibAnnex.Topology.MetricSpace.CompactIsometry": []
+  },
+  "resolved_mathlibannex_import_closure": [
+    {
+      "bytes": 240,
+      "module": "MathlibAnnex.Analysis.Calculus.BilipschitzOrientation",
+      "path": "MathlibAnnex/Analysis/Calculus/BilipschitzOrientation.lean",
+      "sha256": "c2efcf6e49876c394d8226834456d2b8fcef6b56f983ee9f0fb01a41625940bb"
+    },
+    {
+      "bytes": 11709,
+      "module": "MathlibAnnex.Analysis.Calculus.BilipschitzOrientation.Basic",
+      "path": "MathlibAnnex/Analysis/Calculus/BilipschitzOrientation/Basic.lean",
+      "sha256": "261dab30b30d5a5702b1e929065f1df4107bdb7065c5b506cc0506b3064948b8"
+    },
+    {
+      "bytes": 4409,
+      "module": "MathlibAnnex.Analysis.Calculus.BilipschitzOrientation.Constancy",
+      "path": "MathlibAnnex/Analysis/Calculus/BilipschitzOrientation/Constancy.lean",
+      "sha256": "ac1def7085667b088f820463c5cafbfcc53fd450ff7489c07fae85e506455344"
+    },
+    {
+      "bytes": 19715,
+      "module": "MathlibAnnex.Analysis.Calculus.BilipschitzOrientation.Piola",
+      "path": "MathlibAnnex/Analysis/Calculus/BilipschitzOrientation/Piola.lean",
+      "sha256": "491e9961c2a8477551f71530bbf088db4a0e487aacd764f61ff6f107ba6e2c26"
+    },
+    {
+      "bytes": 13867,
+      "module": "MathlibAnnex.Analysis.Calculus.FDeriv.Range",
+      "path": "MathlibAnnex/Analysis/Calculus/FDeriv/Range.lean",
+      "sha256": "7cf5d0bd6b27c5362b22c1cac1317e839cfaa11359e7baf6212c6572fef2f6a3"
+    },
+    {
+      "bytes": 3510,
+      "module": "MathlibAnnex.Analysis.Calculus.FDeriv.SeminormBound",
+      "path": "MathlibAnnex/Analysis/Calculus/FDeriv/SeminormBound.lean",
+      "sha256": "6581a2d6809d41cd95a40e57eca852154adc077d44c69154142f39b34034490e"
+    },
+    {
+      "bytes": 38526,
+      "module": "MathlibAnnex.Analysis.Calculus.Mollification",
+      "path": "MathlibAnnex/Analysis/Calculus/Mollification.lean",
+      "sha256": "1afc21a0227dd17eb11f989254312f340c89ec321137373dfc5637413c02aced"
+    },
+    {
+      "bytes": 34171,
+      "module": "MathlibAnnex.Analysis.Calculus.Piola",
+      "path": "MathlibAnnex/Analysis/Calculus/Piola.lean",
+      "sha256": "08a27be399d3c2bfa8194affe89fb8b8beeb26b85bf48499a75581f4e625ff38"
+    },
+    {
+      "bytes": 19156,
+      "module": "MathlibAnnex.Analysis.Convex.Body.Radial",
+      "path": "MathlibAnnex/Analysis/Convex/Body/Radial.lean",
+      "sha256": "30f0de6c08b9148f621e4b7cf67fea14f741826e400ebcf63fa441a0fdaf2da8"
+    },
+    {
+      "bytes": 9894,
+      "module": "MathlibAnnex.Analysis.Convex.BoundaryChord",
+      "path": "MathlibAnnex/Analysis/Convex/BoundaryChord.lean",
+      "sha256": "116b518052791589991334b83a8a198a768eaef19477925f9dfea4bec8107dc8"
+    },
+    {
+      "bytes": 6191,
+      "module": "MathlibAnnex.Analysis.Convex.CompactHull",
+      "path": "MathlibAnnex/Analysis/Convex/CompactHull.lean",
+      "sha256": "7adf922ba93eda1eed2a80c7f9762e079c003f563fdd468492040e927d536246"
+    },
+    {
+      "bytes": 4099,
+      "module": "MathlibAnnex.Analysis.Convex.ExtremeSupport",
+      "path": "MathlibAnnex/Analysis/Convex/ExtremeSupport.lean",
+      "sha256": "bf9f1e4a02a6c7fc5c3786ef02ee9a5e5a81fa1b66dab4bbc10cd2351cb50c10"
+    },
+    {
+      "bytes": 16069,
+      "module": "MathlibAnnex.Analysis.Convex.LexicographicSelection",
+      "path": "MathlibAnnex/Analysis/Convex/LexicographicSelection.lean",
+      "sha256": "e41c6daa9aae8d8822b2dd3422c4482e3974cd0f4eff616e926bc12227be9505"
+    },
+    {
+      "bytes": 4168,
+      "module": "MathlibAnnex.Analysis.Convex.PluckerBody",
+      "path": "MathlibAnnex/Analysis/Convex/PluckerBody.lean",
+      "sha256": "62b03275281c947b27bbe384f78353a48e709e789980378079e2582562e80796"
+    },
+    {
+      "bytes": 19208,
+      "module": "MathlibAnnex.Analysis.Convex.PluckerBody.Weighted",
+      "path": "MathlibAnnex/Analysis/Convex/PluckerBody/Weighted.lean",
+      "sha256": "b4a13230903157adc8dd48992132481b73b2267a9cae926d227e8d4e6276479a"
+    },
+    {
+      "bytes": 2689,
+      "module": "MathlibAnnex.Analysis.Distribution.Divergence",
+      "path": "MathlibAnnex/Analysis/Distribution/Divergence.lean",
+      "sha256": "4a35a012698b8e6f52a5a8cfe098f47187ed2c6bb3306cdfa060f720eefe1a78"
+    },
+    {
+      "bytes": 2581,
+      "module": "MathlibAnnex.Analysis.Distribution.TestField",
+      "path": "MathlibAnnex/Analysis/Distribution/TestField.lean",
+      "sha256": "0d0baa718378b9784f404a04571931cc6063355c52ac5a9541bd72bc53926998"
+    },
+    {
+      "bytes": 2034,
+      "module": "MathlibAnnex.Analysis.Distribution.WeakGradient",
+      "path": "MathlibAnnex/Analysis/Distribution/WeakGradient.lean",
+      "sha256": "bb7fb4c71dc681bc013f36330b006dc0652e40af2ac80324727b1f3a75e686cf"
+    },
+    {
+      "bytes": 885,
+      "module": "MathlibAnnex.Analysis.Distribution.WeakGradient.Basic",
+      "path": "MathlibAnnex/Analysis/Distribution/WeakGradient/Basic.lean",
+      "sha256": "d6c9cdb57136fbd6df9ca3af4024fc92e412a6ecd171d74abd07f624c0dcc473"
+    },
+    {
+      "bytes": 7690,
+      "module": "MathlibAnnex.Analysis.Distribution.WeakGradient.Lipschitz",
+      "path": "MathlibAnnex/Analysis/Distribution/WeakGradient/Lipschitz.lean",
+      "sha256": "3216e09388a3973fbfe46c9c282194659eff54616139f4a6932ab2d34cb87816"
+    },
+    {
+      "bytes": 23031,
+      "module": "MathlibAnnex.Analysis.Distribution.WeakGradient.Local",
+      "path": "MathlibAnnex/Analysis/Distribution/WeakGradient/Local.lean",
+      "sha256": "b9b1277987d122e403175cd5bb9f7a3a485853d2f7260163d7a619fbe4c707ea"
+    },
+    {
+      "bytes": 8692,
+      "module": "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundary",
+      "path": "MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/ConvexBoundary.lean",
+      "sha256": "816a0aaf77ff7b39caa69e26596536e538cda132e5607d55978b75127798cc2a"
+    },
+    {
+      "bytes": 5188,
+      "module": "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryCenters",
+      "path": "MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/ConvexBoundaryCenters.lean",
+      "sha256": "259580b3e1616e4696845f3077d33a3ff00e8306d9a912db835c6bbd2553c366"
+    },
+    {
+      "bytes": 21393,
+      "module": "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryCoordinates",
+      "path": "MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/ConvexBoundaryCoordinates.lean",
+      "sha256": "1dd927ba601c2510c207e039890268ee9cca543bcee1719d8829e47919e07f48"
+    },
+    {
+      "bytes": 15802,
+      "module": "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryGeometry",
+      "path": "MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/ConvexBoundaryGeometry.lean",
+      "sha256": "d8670fae28a7f50f1790703c530b930916c2ffb8f0b182a09e624758645d137d"
+    },
+    {
+      "bytes": 8119,
+      "module": "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryGroup",
+      "path": "MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/ConvexBoundaryGroup.lean",
+      "sha256": "954e57691fd27749586501c17eac663d653b5f2029fea61ef84de8d3951ac722"
+    },
+    {
+      "bytes": 8403,
+      "module": "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.ConvexBoundaryVolume",
+      "path": "MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/ConvexBoundaryVolume.lean",
+      "sha256": "8c7f71294c2f1328ea852f62835aeb6d39b3f63c3a9aff27fa9745605a950019"
+    },
+    {
+      "bytes": 33105,
+      "module": "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.Local",
+      "path": "MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/Local.lean",
+      "sha256": "2a992a460eade3e92f642ad76ebd00733614d65a4e338b36e25ac0517d39521a"
+    },
+    {
+      "bytes": 5989,
+      "module": "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.OpenConnected",
+      "path": "MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/OpenConnected.lean",
+      "sha256": "310c616b8fddb9564dada72f3eab8550634db706e2b85ada8feee63ab7b83d0a"
+    },
+    {
+      "bytes": 4037,
+      "module": "MathlibAnnex.Analysis.Normed.Affine.Reflection",
+      "path": "MathlibAnnex/Analysis/Normed/Affine/Reflection.lean",
+      "sha256": "2206e447833f35910561aa666c22e5ea0b0d9b65605bcd52a8e108435dde6bb0"
+    },
+    {
+      "bytes": 10736,
+      "module": "MathlibAnnex.Analysis.Normed.Ball.VolumeRigidity",
+      "path": "MathlibAnnex/Analysis/Normed/Ball/VolumeRigidity.lean",
+      "sha256": "9756f57fc5d714669feddb9a043df622911ef2308dcdd67bb5c8f4a9d9e6a0e8"
+    },
+    {
+      "bytes": 28390,
+      "module": "MathlibAnnex.Analysis.Normed.Dual.DeterminantFrame",
+      "path": "MathlibAnnex/Analysis/Normed/Dual/DeterminantFrame.lean",
+      "sha256": "20cc2318e3dd5aadd56a90ccb13401f499b78fefa0293a5166d2603931804e39"
+    },
+    {
+      "bytes": 48251,
+      "module": "MathlibAnnex.Analysis.Normed.Dual.Satellite",
+      "path": "MathlibAnnex/Analysis/Normed/Dual/Satellite.lean",
+      "sha256": "dc5391d72ece72d9b73efe21b5e5e06e492113cbd1952696f8c391eee168d79a"
+    },
+    {
+      "bytes": 2576,
+      "module": "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm",
+      "path": "MathlibAnnex/Analysis/Normed/Module/EquivalentSeminorm.lean",
+      "sha256": "470a0b031a2fdc2403b83105bc8cfc49430da846aa3767d9544a1a073d9e0b3c"
+    },
+    {
+      "bytes": 6159,
+      "module": "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.BodyTransport",
+      "path": "MathlibAnnex/Analysis/Normed/Module/EquivalentSeminorm/BodyTransport.lean",
+      "sha256": "4ed38085706211baba94e3d281056fd75b0e868e5e81d2ee572d4410181df045"
+    },
+    {
+      "bytes": 2498,
+      "module": "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Topology",
+      "path": "MathlibAnnex/Analysis/Normed/Module/EquivalentSeminorm/Topology.lean",
+      "sha256": "434641d83d4ce6a852aec0840e5d14cc3f25ae82708de5944278fe2edb5f63f0"
+    },
+    {
+      "bytes": 7717,
+      "module": "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Transport",
+      "path": "MathlibAnnex/Analysis/Normed/Module/EquivalentSeminorm/Transport.lean",
+      "sha256": "335f3a472ebbc29fc092ec099388ef6fa4b423fe3ce8913b81332f1d30314800"
+    },
+    {
+      "bytes": 14722,
+      "module": "MathlibAnnex.Analysis.Normed.Operator.Determinant",
+      "path": "MathlibAnnex/Analysis/Normed/Operator/Determinant.lean",
+      "sha256": "f73027f806e510254cbc0a4a66ca57016313263a5dfd5a169230bd4a19c14973"
+    },
+    {
+      "bytes": 32351,
+      "module": "MathlibAnnex.Analysis.Normed.Operator.FiniteRecovery",
+      "path": "MathlibAnnex/Analysis/Normed/Operator/FiniteRecovery.lean",
+      "sha256": "9c2cf65f17cc92604de0ab3341e2ff2774d6034febd820346c19bda586f15b0a"
+    },
+    {
+      "bytes": 27790,
+      "module": "MathlibAnnex.Analysis.Normed.Operator.FiniteSup",
+      "path": "MathlibAnnex/Analysis/Normed/Operator/FiniteSup.lean",
+      "sha256": "ab41f983d882eab1e57f1391925bbd27b1ba4246437468abdad28d3f3c240bf3"
+    },
+    {
+      "bytes": 22250,
+      "module": "MathlibAnnex.Analysis.Normed.Operator.PluckerSupport",
+      "path": "MathlibAnnex/Analysis/Normed/Operator/PluckerSupport.lean",
+      "sha256": "0226eda2bee3545d2c2cfda5e4b87fdcf310c06b6b91faab5ab468f39b6c94e4"
+    },
+    {
+      "bytes": 4934,
+      "module": "MathlibAnnex.Analysis.Normed.Operator.SelectedMinor",
+      "path": "MathlibAnnex/Analysis/Normed/Operator/SelectedMinor.lean",
+      "sha256": "cb6f6b426577787508eb7c2ed062ed004f4def4c92d941d6dc6581e091723680"
+    },
+    {
+      "bytes": 13079,
+      "module": "MathlibAnnex.Analysis.Normed.Plucker.AlmostExtension",
+      "path": "MathlibAnnex/Analysis/Normed/Plucker/AlmostExtension.lean",
+      "sha256": "035827acac1657dfd3ace509acabb5d6938be1247739d533a07109f21c0d5128"
+    },
+    {
+      "bytes": 5983,
+      "module": "MathlibAnnex.Analysis.Normed.Plucker.Average",
+      "path": "MathlibAnnex/Analysis/Normed/Plucker/Average.lean",
+      "sha256": "f450a3f5c738498efd79b44b8c8aafd6eb16903b78bd7e156f651c2706c2933e"
+    },
+    {
+      "bytes": 10448,
+      "module": "MathlibAnnex.Analysis.Normed.Plucker.BodyInvariance",
+      "path": "MathlibAnnex/Analysis/Normed/Plucker/BodyInvariance.lean",
+      "sha256": "abc39b6777fa0e63b1ce522aae423f3e7ea084179946976d513dfc9d6a7bb7c9"
+    },
+    {
+      "bytes": 8162,
+      "module": "MathlibAnnex.Analysis.Normed.Plucker.BoundaryExtension",
+      "path": "MathlibAnnex/Analysis/Normed/Plucker/BoundaryExtension.lean",
+      "sha256": "383bf769c7fb49df4acbe08d512002e7a42d91004fc6e62f42d49d832448a9e3"
+    },
+    {
+      "bytes": 16070,
+      "module": "MathlibAnnex.Analysis.Normed.Plucker.ConvexBoundaryAverage",
+      "path": "MathlibAnnex/Analysis/Normed/Plucker/ConvexBoundaryAverage.lean",
+      "sha256": "cd795b57e91fde1e285b8bd3306e4b36a0b968df4a2356b843c75c9448b66bbb"
+    },
+    {
+      "bytes": 30330,
+      "module": "MathlibAnnex.Analysis.Normed.Plucker.ConvexBoundaryInvariance",
+      "path": "MathlibAnnex/Analysis/Normed/Plucker/ConvexBoundaryInvariance.lean",
+      "sha256": "a538f54757987b255307901e1411c4f050c183e7047255582fcb6d3c68900d2c"
+    },
+    {
+      "bytes": 16707,
+      "module": "MathlibAnnex.Analysis.Normed.Plucker.LimitRecovery",
+      "path": "MathlibAnnex/Analysis/Normed/Plucker/LimitRecovery.lean",
+      "sha256": "22cee7e78f9c85a5707fad2f6db5fc60b107ed6b49773eba5844826167e64e48"
+    },
+    {
+      "bytes": 2977,
+      "module": "MathlibAnnex.Analysis.Normed.Plucker.ModelRigidity",
+      "path": "MathlibAnnex/Analysis/Normed/Plucker/ModelRigidity.lean",
+      "sha256": "dfaed0b0702ffa9e59f4330e6977718605be9188e5b81d5a6207259e665b307e"
+    },
+    {
+      "bytes": 3308,
+      "module": "MathlibAnnex.Analysis.Normed.Plucker.ModelRigidityOfLE",
+      "path": "MathlibAnnex/Analysis/Normed/Plucker/ModelRigidityOfLE.lean",
+      "sha256": "e208c8e5fb7c51d904a95b603b2fbb81b5ae77c8283a300911ff1feb627150b2"
+    },
+    {
+      "bytes": 11714,
+      "module": "MathlibAnnex.Analysis.Normed.Plucker.NonexpansiveExtension",
+      "path": "MathlibAnnex/Analysis/Normed/Plucker/NonexpansiveExtension.lean",
+      "sha256": "22423ec9b6622fb17826c86a58a204f3e87d06d637baeac8ffd02fbd82d9e3d6"
+    },
+    {
+      "bytes": 19637,
+      "module": "MathlibAnnex.Analysis.Normed.Plucker.RadialAverage",
+      "path": "MathlibAnnex/Analysis/Normed/Plucker/RadialAverage.lean",
+      "sha256": "1ed75ad8e157b298f9cad83d90b3c52ef9c741d2c18a38455444d57230b33a4b"
+    },
+    {
+      "bytes": 47467,
+      "module": "MathlibAnnex.Analysis.Normed.Plucker.RecoveryCertificate",
+      "path": "MathlibAnnex/Analysis/Normed/Plucker/RecoveryCertificate.lean",
+      "sha256": "2a6ea631ab1d43e05f8bea6fe9827290e795bd6818a0e40d5e1e63952eb71290"
+    },
+    {
+      "bytes": 2081,
+      "module": "MathlibAnnex.Analysis.Normed.Plucker.Weighted",
+      "path": "MathlibAnnex/Analysis/Normed/Plucker/Weighted.lean",
+      "sha256": "bafe0181db4156975ccc2cb64beaaaabab42df8d27cb8917834379645f664ef0"
+    },
+    {
+      "bytes": 17651,
+      "module": "MathlibAnnex.Analysis.Normed.Plucker.WeightedSupport",
+      "path": "MathlibAnnex/Analysis/Normed/Plucker/WeightedSupport.lean",
+      "sha256": "4a90eea7368023c575efc29d5896ac6039d78801ee6c8703b666befff6c0de1a"
+    },
+    {
+      "bytes": 1529,
+      "module": "MathlibAnnex.Analysis.Normed.Sphere.Basic",
+      "path": "MathlibAnnex/Analysis/Normed/Sphere/Basic.lean",
+      "sha256": "e514916d29cb77634a592e6b35b7620b67ef4eee938045a72ed16b3875bc3ee0"
+    },
+    {
+      "bytes": 12854,
+      "module": "MathlibAnnex.Analysis.Normed.Sphere.IsometryExtension",
+      "path": "MathlibAnnex/Analysis/Normed/Sphere/IsometryExtension.lean",
+      "sha256": "f35ad0e33c32fc837b6a40dab7a7a8432fef05366228af8dbf9fc8451f01213f"
+    },
+    {
+      "bytes": 7513,
+      "module": "MathlibAnnex.Analysis.Normed.Sphere.RadialBall",
+      "path": "MathlibAnnex/Analysis/Normed/Sphere/RadialBall.lean",
+      "sha256": "57619c3d7f1ead5ea9d6c03cda00c7c5e2cdf53dd35ac6ed63f88dfe87af888c"
+    },
+    {
+      "bytes": 11648,
+      "module": "MathlibAnnex.Analysis.Normed.Sphere.RadialExtension",
+      "path": "MathlibAnnex/Analysis/Normed/Sphere/RadialExtension.lean",
+      "sha256": "da87920da97c82d84089e8991089f17f30ce14fb837c65ea3d90baee398af253"
+    },
+    {
+      "bytes": 14848,
+      "module": "MathlibAnnex.Analysis.Normed.Sphere.RadialJacobian",
+      "path": "MathlibAnnex/Analysis/Normed/Sphere/RadialJacobian.lean",
+      "sha256": "1f1461d8a40f7627dfa1b64ed906028deedf1d95e82e3c21648b0cbecf8ef2d3"
+    },
+    {
+      "bytes": 8036,
+      "module": "MathlibAnnex.LinearAlgebra.Matrix.MaximalMinor",
+      "path": "MathlibAnnex/LinearAlgebra/Matrix/MaximalMinor.lean",
+      "sha256": "896790df133dbaf43b041d781bc736f58ffc6b0ae8f2caebaa83b51151f64b10"
+    },
+    {
+      "bytes": 16615,
+      "module": "MathlibAnnex.LinearAlgebra.Matrix.MaximalMinorFactorization",
+      "path": "MathlibAnnex/LinearAlgebra/Matrix/MaximalMinorFactorization.lean",
+      "sha256": "c294648d235847f5aa67540ecfdcda1fde5e6f11dbe637fa56fe21fd3c9a7d13"
+    },
+    {
+      "bytes": 2720,
+      "module": "MathlibAnnex.LinearAlgebra.Matrix.VolumeScaledMaximalMinor",
+      "path": "MathlibAnnex/LinearAlgebra/Matrix/VolumeScaledMaximalMinor.lean",
+      "sha256": "0e33cf4fb4b568c069b9cfe6a236d675c5cda0cc2e249c19c75c768c3eb558b0"
+    },
+    {
+      "bytes": 8056,
+      "module": "MathlibAnnex.MeasureTheory.Function.AEConstant",
+      "path": "MathlibAnnex/MeasureTheory/Function/AEConstant.lean",
+      "sha256": "bd4be526ee7605be5bfaefcecf5ede26a87d4b053f053084dd20db58535a0030"
+    },
+    {
+      "bytes": 19119,
+      "module": "MathlibAnnex.MeasureTheory.Integral.DeterminantContinuity",
+      "path": "MathlibAnnex/MeasureTheory/Integral/DeterminantContinuity.lean",
+      "sha256": "757fd8a123f25066f3c77df75bf194b4a9c90917848dec3fce0e5d5842b39607"
+    },
+    {
+      "bytes": 3953,
+      "module": "MathlibAnnex.MeasureTheory.Integral.ExtremePoint",
+      "path": "MathlibAnnex/MeasureTheory/Integral/ExtremePoint.lean",
+      "sha256": "ac56c42ebf4729d6e81b33f64b79292cae78a354c6f7ea1a81ed3e6a129d23c3"
+    },
+    {
+      "bytes": 12259,
+      "module": "MathlibAnnex.MeasureTheory.Integral.MaximalMinor",
+      "path": "MathlibAnnex/MeasureTheory/Integral/MaximalMinor.lean",
+      "sha256": "d4a85e67430153382acb696743570da463bd1269e4a2e3f26781e6cf663d20ea"
+    },
+    {
+      "bytes": 14601,
+      "module": "MathlibAnnex.MeasureTheory.Integral.MaximalMinorBoundary",
+      "path": "MathlibAnnex/MeasureTheory/Integral/MaximalMinorBoundary.lean",
+      "sha256": "3b7d1ebc3c867898609f7275779c8d5ef0aa6646bc04f964057958404c10f925"
+    },
+    {
+      "bytes": 7911,
+      "module": "MathlibAnnex.MeasureTheory.Integral.MaximalMinorConvexBoundary",
+      "path": "MathlibAnnex/MeasureTheory/Integral/MaximalMinorConvexBoundary.lean",
+      "sha256": "7cdd64b552593650f9e0225203356c21eb0fe97f7077222203f503a87dec10da"
+    },
+    {
+      "bytes": 1151,
+      "module": "MathlibAnnex.MeasureTheory.Measure.EquivalentSeminormBall",
+      "path": "MathlibAnnex/MeasureTheory/Measure/EquivalentSeminormBall.lean",
+      "sha256": "8badba08252e453969cf9982306d2c74cbad5e3ed0454b4f62cc50f62b23c639"
+    },
+    {
+      "bytes": 2855,
+      "module": "MathlibAnnex.Topology.MetricSpace.CompactIsometry",
+      "path": "MathlibAnnex/Topology/MetricSpace/CompactIsometry.lean",
+      "sha256": "41c979a8f37413c3728c1bbdd3eda604322817a1b568f5f02c34ea8d7877b27f"
+    }
+  ],
+  "schema_revision": 3,
+  "source_admission": "ACCEPTED_SOURCE_S_PRIVATE_NATIVE",
+  "source_module_count": 72,
+  "source_permission": "docs/releases/v0.7.0-source-permission.md"
+}

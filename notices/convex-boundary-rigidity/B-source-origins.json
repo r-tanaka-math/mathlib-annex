@@ -1,0 +1,945 @@
+{
+  "schema": "SPHERE_BOUNDARY_ANNEX_B_RETURN_ORIGINS_R1",
+  "contract_id": "SPHERE_BOUNDARY_ANNEX_W00_R1",
+  "new_source_authorship": "New proof-body candidates prepared for the Lean Workbench project with OpenAI assistance. No claim of human review or compiled acceptance.",
+  "new_source_license": "Apache-2.0; LICENSE included. Existing author/license headers retained where present.",
+  "new_sources": [
+    {
+      "path": "SOURCE/MathlibAnnex/Analysis/Convex/PluckerBody/Weighted.lean",
+      "sha256": "b0248d5691f3ac574651efdc455d3283610dc87948f1f4a6d042b3b6773729d9",
+      "kind": "NEW_SOURCE_CANDIDATE",
+      "modification": "new owned module; no baseline overwrite"
+    },
+    {
+      "path": "SOURCE/MathlibAnnex/Analysis/Convex/ExtremeSupport.lean",
+      "sha256": "40f611369c31bcc44ae04719bb7f9e88a8caac69750fbb29bcb364d9611f3544",
+      "kind": "NEW_SOURCE_CANDIDATE",
+      "modification": "new owned module; no baseline overwrite"
+    },
+    {
+      "path": "SOURCE/MathlibAnnex/Analysis/Normed/Plucker/WeightedSupport.lean",
+      "sha256": "4c18141bfa2a9b93d1b8ba0b4cba4150e371eed501b3b9cccae4bb7ca2badf6b",
+      "kind": "NEW_SOURCE_CANDIDATE",
+      "modification": "new owned module; no baseline overwrite"
+    },
+    {
+      "path": "SOURCE/MathlibAnnex/MeasureTheory/Integral/ExtremePoint.lean",
+      "sha256": "73572c610e2742fd1095b63e38663cd7d85eae200e2b27d9ee056d081c4e5fa2",
+      "kind": "NEW_SOURCE_CANDIDATE",
+      "modification": "new owned module; no baseline overwrite"
+    },
+    {
+      "path": "SOURCE/MathlibAnnex/Analysis/Distribution/WeakGradient/Lipschitz.lean",
+      "sha256": "a2d38b61e1925737b2d50d6d27c806ffabee8d59d062be4e3af6cebc7ad39146",
+      "kind": "NEW_SOURCE_CANDIDATE",
+      "modification": "new owned module; no baseline overwrite"
+    },
+    {
+      "path": "SOURCE/MathlibAnnex/Analysis/Calculus/FDeriv/Range.lean",
+      "sha256": "252f3235512f63efb0747c5e290511e9a341109c6594f10ad037108bcf07b236",
+      "kind": "NEW_SOURCE_CANDIDATE",
+      "modification": "new owned module; no baseline overwrite"
+    },
+    {
+      "path": "SOURCE/MathlibAnnex/Analysis/Normed/Plucker/AlmostExtension.lean",
+      "sha256": "00ebcd7c11caee7aff3aca2feea6c6441616e8140de557242b35ca2429a92963",
+      "kind": "NEW_SOURCE_CANDIDATE",
+      "modification": "new owned module; no baseline overwrite"
+    },
+    {
+      "path": "SOURCE/MathlibAnnex/Analysis/Normed/Plucker/ModelRigidityOfLE.lean",
+      "sha256": "bc9e213e6fabb8e1e03a7e4a45eb4fdf7895a587c0df7a5a20a1ff2c4732488d",
+      "kind": "NEW_SOURCE_CANDIDATE",
+      "modification": "new owned module; no baseline overwrite"
+    }
+  ],
+  "consumer_origins": [
+    {
+      "path": "CONSUMERS/Interfaces/ContinuousLinearMap_exists_linearEquiv_of_maximalMinors_eq_smul.lean",
+      "bytes": 1083,
+      "sha256": "f1ca27212bb02a924eb3d59b6b2eb06bed346fb4a7b5374548078ec073152190",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/EquivalentSeminorm_nonempty_linearIsometryEquiv_of_pluckerBodies_eq_of_le.lean",
+      "bytes": 674,
+      "sha256": "58c2777c4b5137ecd0bbec9495f7e2798cf5694c71404be4de3b98d835b98d58",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/PluckerBody_body_eq_singleton_of_lt.lean",
+      "bytes": 484,
+      "sha256": "c648dca1b58c0d6937e0cd7f0ae7fcc0bd46ef3ca1ccc36b983322861ac2ca48",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/PluckerBody_convex_weightedBody.lean",
+      "bytes": 488,
+      "sha256": "fba04315a302abd1743a60ef407091d5a2938f03583e5f8748938aceb98715a4",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/PluckerBody_exists_extreme_weightedGenerator_almostIsometric.lean",
+      "bytes": 1739,
+      "sha256": "02d9ed1880769e234234a9580f35362de37b4757f24e26b353d53b5b50c58906",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/PluckerBody_exists_supporting_form_weighted.lean",
+      "bytes": 1387,
+      "sha256": "5b51255db9c0f16ea3c9813d73c70c59c30d564f60b4f12ddb0ef8d7c33c47f3",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/PluckerBody_isCompact_weightedBody.lean",
+      "bytes": 490,
+      "sha256": "12763e5fbd320a35cec821dbd6de75399d7a7e1ad1c0049b91725116f4de2c0e",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/PluckerBody_isCompact_weightedGenerators.lean",
+      "bytes": 502,
+      "sha256": "e72d89e6092874ead5268d463309e73c2038413e4252fbf9dbaff0bc13101526",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/PluckerBody_neg_mem_extremePoints_weightedBody.lean",
+      "bytes": 667,
+      "sha256": "5de56f5587e8ae8127ecb504bbc01d051d6e586e85407ca8a63230c081df3d4e",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/PluckerBody_weightedBody_eq_image_body.lean",
+      "bytes": 649,
+      "sha256": "245ba14f395aa2fd14cd88eee08f4278a58a90bf6f6c00d73a45c3b9c70883be",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/PluckerBody_weightedBody_neg.lean",
+      "bytes": 609,
+      "sha256": "2d7f19f3014ece8e932a64ec457bda7bd0a4749993c1bd5318701cd1d9b6804e",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/PluckerBody_weightedGenerators_eq_image_generators.lean",
+      "bytes": 673,
+      "sha256": "50a4039f0894bf7c9a25dd3d6a8f07cd3174f8530775129e3e9d0481f8f1994b",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/PluckerBody_weightedGenerators_nonempty.lean",
+      "bytes": 500,
+      "sha256": "91256d169fcac350828c241d5b593b4560619ef043199e4a0989dfad70ba87dc",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/PluckerBody_weightedGenerators_subset_weightedBody.lean",
+      "bytes": 554,
+      "sha256": "61511a14694e866ba14029423ef1c66d362f57e310fbf6a183877d7d45b5b2eb",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/PluckerBody_zero_mem_interior_weightedBody.lean",
+      "bytes": 599,
+      "sha256": "399245cd932e78f9cc58c98a8a67b1fd49a0b3fa2a4cb529885f7d94ad6ed971",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/PluckerRecovery_nonempty_linearCertificate_of_pluckerBodies_eq_of_le.lean",
+      "bytes": 701,
+      "sha256": "1e0026be8ef3812a31a62548b5ea72383f4b6a7b576b9cdb1a552a9b4fa67b8f",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/ae_eq_const_of_integral_mem_extremePoints.lean",
+      "bytes": 850,
+      "sha256": "4d01b8ecef47fb522e7deef1e111e1cd5b18197f68fd3594b221ea86beb19ed9",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/exists_mem_extremePoints_inter_of_convexHull_eq.lean",
+      "bytes": 790,
+      "sha256": "538dad3270991f9a41444e8d21d5d8220b3dda07feb8932579982da405a31cb4",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/image_subset_range_of_ae_fderiv_range_subset.lean",
+      "bytes": 939,
+      "sha256": "007b793fbdb4f580ddbebb9a31394076e08c24163d49a807be49e62c83af66bc",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Interfaces/weakDivergenceZero_of_lipschitzWith_of_ae_fderiv_eq_zero.lean",
+      "bytes": 802,
+      "sha256": "a91f6dd41eb1ab7798561d62067e9d8121049b54694347a9333e4cb2e80d5c8f",
+      "examples": 1,
+      "kind": "FROZEN_INTERFACE",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Legacy/EquivalentSeminorm_nonempty_linearIsometryEquiv_of_pluckerBodies_eq.lean",
+      "bytes": 654,
+      "sha256": "bc92de584667fea735933e4a250a6836f3be0a6f5d3ac8ec12cad7338ed7d73d",
+      "examples": 1,
+      "kind": "LEGACY_REGRESSION",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Legacy/MankiewiczOpenConnected.lean",
+      "bytes": 554,
+      "sha256": "6eb78dd265015d1c62443aba170585b204bce7a5dd0ff34bb26c66b8932b122e",
+      "examples": 1,
+      "kind": "LEGACY_REGRESSION",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Legacy/Sphere_nonempty_isometryEquiv_iff_nonempty_linearIsometryEquiv_finiteDimensional.lean",
+      "bytes": 683,
+      "sha256": "b1e5d86c0d416660ca5f91bc69185025ee01e3379939a7015cc58611990b59f9",
+      "examples": 1,
+      "kind": "LEGACY_REGRESSION",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Legacy/Sphere_nonempty_isometryEquiv_iff_nonempty_linearIsometryEquiv_of_finiteDimensional.lean",
+      "bytes": 700,
+      "sha256": "8c0abc5d44eee3d6de0c14c48b0e53188893a99432cb0717e6cc083e3dfffaac",
+      "examples": 1,
+      "kind": "LEGACY_REGRESSION",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Legacy/Sphere_nonempty_linearIsometryEquiv_of_isometryEquiv_finiteDimensional.lean",
+      "bytes": 672,
+      "sha256": "a08457ba731521559c8b78e8bffb7a14faeb9d8a2a5586d15160b6b5330535b5",
+      "examples": 1,
+      "kind": "LEGACY_REGRESSION",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Legacy/Sphere_nonempty_linearIsometryEquiv_of_isometryEquiv_finiteDimensional_codomain.lean",
+      "bytes": 655,
+      "sha256": "6a55e0ed793d5c0a636e88964c0e01b697948e5d8ec1121c78955182e4f69998",
+      "examples": 1,
+      "kind": "LEGACY_REGRESSION",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Legacy/Sphere_nonempty_linearIsometryEquiv_of_isometryEquiv_finiteDimensional_domain.lean",
+      "bytes": 653,
+      "sha256": "7903e3f8b0067cbed227138780341a83b206310b695f3cf385c898a9bde528f3",
+      "examples": 1,
+      "kind": "LEGACY_REGRESSION",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Legacy/Sphere_nonempty_linearIsometryEquiv_of_isometryEquiv_of_finiteDimensional.lean",
+      "bytes": 689,
+      "sha256": "37f7c665a2262c18928ac6d83b03cc1f216b2b6daa614db3574b178ccc975df7",
+      "examples": 1,
+      "kind": "LEGACY_REGRESSION",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Legacy/Sphere_nonempty_linearIsometryEquiv_of_isometry_surjective_finiteDimensional.lean",
+      "bytes": 738,
+      "sha256": "0b84173c48cd4ca3f46702320d8931b9875b658eb58f5a1f46961bc22aa7021c",
+      "examples": 1,
+      "kind": "LEGACY_REGRESSION",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Legacy/Sphere_nonempty_linearIsometryEquiv_of_isometry_surjective_of_finiteDimensional.lean",
+      "bytes": 755,
+      "sha256": "a4604d94afdfb9c522b0d369edf882b28c5b1892d8efe08c4e80e6ed48155ae3",
+      "examples": 1,
+      "kind": "LEGACY_REGRESSION",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "Byte-preserved dispatched full-type consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Modules/AlmostExtension.lean",
+      "bytes": 4498,
+      "sha256": "872df1e5791c81f065e12d3ed5b25f82e10e9dab525423b067a12bd3b10fadc6",
+      "examples": 3,
+      "kind": "MODULE_HELPERS_AND_PUBLIC_FIELDS",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "New explicit complete-type proof-term consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Modules/DerivativeRange.lean",
+      "bytes": 4797,
+      "sha256": "3a77b968233d55fd2a510cb69c1dad406b8a732a8763eff4263547433fe238f0",
+      "examples": 5,
+      "kind": "MODULE_HELPERS_AND_PUBLIC_FIELDS",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "New explicit complete-type proof-term consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Modules/ExtremePointIntegral.lean",
+      "bytes": 1850,
+      "sha256": "44ffe414458520b6532de6322a0ac6db2ec88807f560202fb75fe822ef15bde5",
+      "examples": 3,
+      "kind": "MODULE_HELPERS_AND_PUBLIC_FIELDS",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "New explicit complete-type proof-term consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Modules/ExtremeSupport.lean",
+      "bytes": 975,
+      "sha256": "cdbad8410540771c429e5efdacecb71ed7742152b71f01e045df45dc1e58a18f",
+      "examples": 2,
+      "kind": "MODULE_HELPERS_AND_PUBLIC_FIELDS",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "New explicit complete-type proof-term consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Modules/ModelRigidityOfLE.lean",
+      "bytes": 2497,
+      "sha256": "0519e79e9177ff4868ccb430f2eaf36bfc0e1613c0d9919ffb260781f03de6af",
+      "examples": 6,
+      "kind": "MODULE_HELPERS_AND_PUBLIC_FIELDS",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "New explicit complete-type proof-term consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Modules/WeakGradientLipschitz.lean",
+      "bytes": 2195,
+      "sha256": "268b7adfa846a47593ff0b1f62595a04d00e1dee51c68e4ef64f17c5c557db95",
+      "examples": 4,
+      "kind": "MODULE_HELPERS_AND_PUBLIC_FIELDS",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "New explicit complete-type proof-term consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Modules/WeightedFoundations.lean",
+      "bytes": 5115,
+      "sha256": "c93f5090f368f70d238d6b24c3f3ee1ec3e8936d3181504b20676d589b84433f",
+      "examples": 15,
+      "kind": "MODULE_HELPERS_AND_PUBLIC_FIELDS",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "New explicit complete-type proof-term consumer",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "CONSUMERS/Modules/WeightedSupport.lean",
+      "bytes": 4650,
+      "sha256": "393a6cd9b0324f30242c435a9c5bb360551b67ed1dea5f505e1267fafc780723",
+      "examples": 7,
+      "kind": "MODULE_HELPERS_AND_PUBLIC_FIELDS",
+      "full_types_and_proof_terms": true,
+      "elaboration": "NOT_RUN",
+      "compile": "NOT_RUN",
+      "origin": "New explicit complete-type proof-term consumer",
+      "license": "Apache-2.0"
+    }
+  ],
+  "received_seed": {
+    "path": "RECEIVED_SEED/MathlibAnnex/Analysis/Normed/Plucker/Weighted.lean",
+    "sha256": "bafe0181db4156975ccc2cb64beaaaabab42df8d27cb8917834379645f664ef0",
+    "owner": "A",
+    "modified": false
+  },
+  "pinned_reference_sources": [
+    {
+      "dispatch_path": "SEED_SOURCE/MathlibAnnex/Analysis/Normed/Plucker/Weighted.lean",
+      "bytes": 2081,
+      "sha256": "bafe0181db4156975ccc2cb64beaaaabab42df8d27cb8917834379645f664ef0",
+      "use": "received shared A00 seed; unchanged",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Convex/PluckerBody.lean",
+      "bytes": 4168,
+      "sha256": "62b03275281c947b27bbe384f78353a48e709e789980378079e2582562e80796",
+      "use": "PINNED_PUBLIC_API_REUSE_AND_READ_ONLY_PROOF_REVIEW",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Convex/CompactHull.lean",
+      "bytes": 6191,
+      "sha256": "7adf922ba93eda1eed2a80c7f9762e079c003f563fdd468492040e927d536246",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/LinearAlgebra/Matrix/MaximalMinor.lean",
+      "bytes": 8036,
+      "sha256": "896790df133dbaf43b041d781bc736f58ffc6b0ae8f2caebaa83b51151f64b10",
+      "use": "canonical ordered minors, scalar and zero formulas",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/LinearAlgebra/Matrix/VolumeScaledMaximalMinor.lean",
+      "bytes": 2720,
+      "sha256": "0e33cf4fb4b568c069b9cfe6a236d675c5cda0cc2e249c19c75c768c3eb558b0",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/MeasureTheory/Measure/EquivalentSeminormBall.lean",
+      "bytes": 1151,
+      "sha256": "8badba08252e453969cf9982306d2c74cbad5e3ed0454b4f62cc50f62b23c639",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Module/EquivalentSeminorm.lean",
+      "bytes": 2576,
+      "sha256": "470a0b031a2fdc2403b83105bc8cfc49430da846aa3767d9544a1a073d9e0b3c",
+      "use": "lower comparison and contraction definition",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Operator/Determinant.lean",
+      "bytes": 14722,
+      "sha256": "f73027f806e510254cbc0a4a66ca57016313263a5dfd5a169230bd4a19c14973",
+      "use": "PINNED_PUBLIC_API_REUSE_AND_READ_ONLY_PROOF_REVIEW",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/MATHLIB/Mathlib/Analysis/Convex/Extreme.lean",
+      "bytes": 14648,
+      "sha256": "484548c667ff0c9982e29db1650199f4d059003413f5ba85d2052b2707077433",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/leanprover-community/mathlib4",
+      "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Plucker/ModelRigidity.lean",
+      "bytes": 2977,
+      "sha256": "dfaed0b0702ffa9e59f4330e6977718605be9188e5b81d5a6207259e665b307e",
+      "use": "PINNED_PUBLIC_API_REUSE_AND_READ_ONLY_PROOF_REVIEW",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Plucker/RecoveryCertificate.lean",
+      "bytes": 47467,
+      "sha256": "2a6ea631ab1d43e05f8bea6fe9827290e795bd6818a0e40d5e1e63952eb71290",
+      "use": "PINNED_PUBLIC_API_REUSE_AND_READ_ONLY_PROOF_REVIEW",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/LinearAlgebra/Matrix/MaximalMinorFactorization.lean",
+      "bytes": 16615,
+      "sha256": "c294648d235847f5aa67540ecfdcda1fde5e6f11dbe637fa56fe21fd3c9a7d13",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "manuscript/main.tex",
+      "bytes": 104374,
+      "sha256": "ff4cd36b3fd63b16ca3e45a1f42b6b71399a18009ea6aa1b492e1b1b82f45999",
+      "use": "authority Prop3.3, Lem8.1, Thm8.2 and independent exact recovery",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/MATHLIB/Mathlib/Analysis/Convex/KreinMilman.lean",
+      "bytes": 6494,
+      "sha256": "32c432d120c4c4c4899818e94087c4ce2b58e563483e7fc6038931ba420b5abb",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/leanprover-community/mathlib4",
+      "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/MATHLIB/Mathlib/Analysis/Convex/Integral.lean",
+      "bytes": 21139,
+      "sha256": "472916ca73b7a5741621c9ad00633019b9a7b83dc23446adfa339ecc6799b23b",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/leanprover-community/mathlib4",
+      "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/MATHLIB/Mathlib/MeasureTheory/Integral/Average.lean",
+      "bytes": 45855,
+      "sha256": "5cf142f700bade03ca6b46e726c0c474a59f5ff63577ef8245a22492723386e9",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/leanprover-community/mathlib4",
+      "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/MATHLIB/Mathlib/Topology/Algebra/Module/FiniteDimension.lean",
+      "bytes": 40074,
+      "sha256": "4c37eb90287932214ecf2a1efe28f1ddb8943147e071ceeb1490334b18bf367b",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/leanprover-community/mathlib4",
+      "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/MATHLIB/Mathlib/Analysis/Normed/Module/FiniteDimension.lean",
+      "bytes": 37378,
+      "sha256": "29f678fceb142dc3500bef1cd6a0d6a18dbc4d20d2310c3c963a53cba5dfe4fe",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/leanprover-community/mathlib4",
+      "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Distribution/WeakGradient.lean",
+      "bytes": 2034,
+      "sha256": "bb7fb4c71dc681bc013f36330b006dc0652e40af2ac80324727b1f3a75e686cf",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Distribution/WeakGradient/Basic.lean",
+      "bytes": 885,
+      "sha256": "d6c9cdb57136fbd6df9ca3af4024fc92e412a6ecd171d74abd07f624c0dcc473",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Distribution/TestField.lean",
+      "bytes": 2581,
+      "sha256": "0d0baa718378b9784f404a04571931cc6063355c52ac5a9541bd72bc53926998",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Distribution/Divergence.lean",
+      "bytes": 2689,
+      "sha256": "4a35a012698b8e6f52a5a8cfe098f47187ed2c6bb3306cdfa060f720eefe1a78",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/MATHLIB/Mathlib/Analysis/Calculus/Rademacher.lean",
+      "bytes": 22797,
+      "sha256": "2679ec11bb4578d4ed0fbc935145aa41a663aa12acf6a779a95c40f3c4d9a351",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/leanprover-community/mathlib4",
+      "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/MATHLIB/Mathlib/Analysis/Calculus/ContDiff/RCLike.lean",
+      "bytes": 8467,
+      "sha256": "d6edae626a8205d182331f687c486cf0ad760047f8e2c4fc7cc448344d396f8a",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/leanprover-community/mathlib4",
+      "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/MATHLIB/Mathlib/Analysis/Calculus/LineDeriv/Basic.lean",
+      "bytes": 29128,
+      "sha256": "141c1cdfa8fcc9f2e537b695e92822efe204d3998e6a30bc5e037632a42d9a65",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/leanprover-community/mathlib4",
+      "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/MATHLIB/Mathlib/Analysis/Convex/Topology.lean",
+      "bytes": 27416,
+      "sha256": "700832588ceb026925b2ceef85f476feeed0ec5f18373de1f3d0447304bf39ab",
+      "use": "PUBLIC_API_REUSE_READ_ONLY",
+      "repository": "https://github.com/leanprover-community/mathlib4",
+      "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Operator/FiniteSup.lean",
+      "bytes": 27790,
+      "sha256": "ab41f983d882eab1e57f1391925bbd27b1ba4246437468abdad28d3f3c240bf3",
+      "use": "PINNED_PUBLIC_API_REUSE_AND_READ_ONLY_PROOF_REVIEW",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Dual/DeterminantFrame.lean",
+      "bytes": 28390,
+      "sha256": "20cc2318e3dd5aadd56a90ccb13401f499b78fefa0293a5166d2603931804e39",
+      "use": "PINNED_PUBLIC_API_REUSE_AND_READ_ONLY_PROOF_REVIEW",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Dual/Satellite.lean",
+      "bytes": 48251,
+      "sha256": "dc5391d72ece72d9b73efe21b5e5e06e492113cbd1952696f8c391eee168d79a",
+      "use": "PINNED_PUBLIC_API_REUSE_AND_READ_ONLY_PROOF_REVIEW",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Operator/FiniteRecovery.lean",
+      "bytes": 32351,
+      "sha256": "9c2cf65f17cc92604de0ab3341e2ff2774d6034febd820346c19bda586f15b0a",
+      "use": "PINNED_PUBLIC_API_REUSE_AND_READ_ONLY_PROOF_REVIEW",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Operator/PluckerSupport.lean",
+      "bytes": 22250,
+      "sha256": "0226eda2bee3545d2c2cfda5e4b87fdcf310c06b6b91faab5ab468f39b6c94e4",
+      "use": "PINNED_PUBLIC_API_REUSE_AND_READ_ONLY_PROOF_REVIEW",
+      "repository": "https://github.com/r-tanaka-math/mathlib-annex",
+      "commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    },
+    {
+      "dispatch_path": "REFERENCE/MATHLIB/Mathlib/MeasureTheory/Measure/OpenPos.lean",
+      "bytes": 12246,
+      "sha256": "e58615b60bff5e995e3133b6e5bf35d22e5f7fded53f23ccd99301926cef5676",
+      "use": "PINNED_PUBLIC_API_REUSE_AND_READ_ONLY_PROOF_REVIEW",
+      "repository": "https://github.com/leanprover-community/mathlib4",
+      "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "license": "Apache-2.0",
+      "reference_source_modified": false
+    }
+  ],
+  "additional_exact_commit_reads": {
+    "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "method": "READ_ONLY_GITHUB_CONNECTOR_EXACT_COMMIT",
+    "repairs": [
+      "LinearMap.ker_eq_bot.mpr hA for left inverse provider",
+      "explicit U argument to LocallyIntegrable.locallyIntegrableOn",
+      "explicit function argument to isClosed_tsupport"
+    ],
+    "references": [
+      {
+        "path": "EVIDENCE/EXTRA_PINNED/B05B06/Mathlib/LinearAlgebra/Basis/VectorSpace.lean",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/LinearAlgebra/Basis/VectorSpace.lean",
+        "sha256": "bbd6e422594477ac39a5d9151f91901cc9fa343042387778944722092fa356f4",
+        "git_blob_sha1": "8a9f20ff43e25ac83a3caa6839e5042f04500f79",
+        "bytes": 16996
+      },
+      {
+        "path": "EVIDENCE/EXTRA_PINNED/B05B06/Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+        "sha256": "b1cb38bf06c496d8fd855cb3236cfea727fc1a83d0b9ba1e282e5f234c58d5d7",
+        "git_blob_sha1": "7689293c251801d33f910111adacc31cba217db8",
+        "bytes": 42093
+      }
+    ]
+  },
+  "evidence_files": [
+    {
+      "path": "EVIDENCE/BASELINE.json",
+      "bytes": 2722,
+      "sha256": "84de0754de5fc4c142f9382c37b3baab95f983542449e405adba14a41f8e83d0",
+      "kind": "IMMUTABLE_SUPPLIED_OR_PINNED_SOURCE_EVIDENCE; NOT_OWNED_PRODUCTION"
+    },
+    {
+      "path": "EVIDENCE/B_W01_JA.md",
+      "bytes": 5846,
+      "sha256": "72e165da4cb46a3a81fba42a1ac8d55b32d24a2aa373a90035a54dd1a0436c6e",
+      "kind": "IMMUTABLE_SUPPLIED_OR_PINNED_SOURCE_EVIDENCE; NOT_OWNED_PRODUCTION"
+    },
+    {
+      "path": "EVIDENCE/CONTRACTS/A_API.lean.txt",
+      "bytes": 6531,
+      "sha256": "ac609de4d3ba03ee9516995367cf91ed232bc7d0f6dce0ebd6ebccd39333cff2",
+      "kind": "IMMUTABLE_SUPPLIED_OR_PINNED_SOURCE_EVIDENCE; NOT_OWNED_PRODUCTION"
+    },
+    {
+      "path": "EVIDENCE/CONTRACTS/B_API.lean.txt",
+      "bytes": 11637,
+      "sha256": "3ce7b42b9834909a12e9f6ba90af7b3a152069a610bee3928f893d16490b9728",
+      "kind": "IMMUTABLE_SUPPLIED_OR_PINNED_SOURCE_EVIDENCE; NOT_OWNED_PRODUCTION"
+    },
+    {
+      "path": "EVIDENCE/CONTRACTS/MAIN_EXPECTED_TYPE.lean.txt",
+      "bytes": 2464,
+      "sha256": "ff429fd1d57a3ae25d54f1dc86b8ee0a47463f25b336c99481e73dea07c4c092",
+      "kind": "IMMUTABLE_SUPPLIED_OR_PINNED_SOURCE_EVIDENCE; NOT_OWNED_PRODUCTION"
+    },
+    {
+      "path": "EVIDENCE/CONTRACTS/SHARED_DEFINITIONS_JA.md",
+      "bytes": 2678,
+      "sha256": "bef81b38485937b1b871c8b7619103a984bde79b0210b56ee7faee0f76fe784e",
+      "kind": "IMMUTABLE_SUPPLIED_OR_PINNED_SOURCE_EVIDENCE; NOT_OWNED_PRODUCTION"
+    },
+    {
+      "path": "EVIDENCE/EXTRA_PINNED/B05B06/Mathlib/LinearAlgebra/Basis/VectorSpace.lean",
+      "bytes": 16996,
+      "sha256": "bbd6e422594477ac39a5d9151f91901cc9fa343042387778944722092fa356f4",
+      "kind": "IMMUTABLE_SUPPLIED_OR_PINNED_SOURCE_EVIDENCE; NOT_OWNED_PRODUCTION"
+    },
+    {
+      "path": "EVIDENCE/EXTRA_PINNED/B05B06/Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+      "bytes": 42093,
+      "sha256": "b1cb38bf06c496d8fd855cb3236cfea727fc1a83d0b9ba1e282e5f234c58d5d7",
+      "kind": "IMMUTABLE_SUPPLIED_OR_PINNED_SOURCE_EVIDENCE; NOT_OWNED_PRODUCTION"
+    },
+    {
+      "path": "EVIDENCE/STATE_AND_RETURN_RULES_JA.md",
+      "bytes": 3713,
+      "sha256": "e7c4828cb8968eef25bad22baa0aca8f70d81650538a0f8fd55b59e611d8c879",
+      "kind": "IMMUTABLE_SUPPLIED_OR_PINNED_SOURCE_EVIDENCE; NOT_OWNED_PRODUCTION"
+    },
+    {
+      "path": "EVIDENCE/W00_INTERFACES.json",
+      "bytes": 75411,
+      "sha256": "0c4fa5dc81d515128808d378cea91c73878848399eab84b6e2b8348cf6cb43c5",
+      "kind": "IMMUTABLE_SUPPLIED_OR_PINNED_SOURCE_EVIDENCE; NOT_OWNED_PRODUCTION"
+    },
+    {
+      "path": "EVIDENCE/W00_OWNERSHIP.json",
+      "bytes": 10131,
+      "sha256": "0f7cbac74661cdc395fe77c50bbe85590c68ef73a3332db4db1b4db000871869",
+      "kind": "IMMUTABLE_SUPPLIED_OR_PINNED_SOURCE_EVIDENCE; NOT_OWNED_PRODUCTION"
+    },
+    {
+      "path": "EVIDENCE/W00_STATEMENT_LEDGER.json",
+      "bytes": 55020,
+      "sha256": "41d140824db763be9d02ac19b1067d743f289ad93b31b0ca3c87cd8bc1fc7b69",
+      "kind": "IMMUTABLE_SUPPLIED_OR_PINNED_SOURCE_EVIDENCE; NOT_OWNED_PRODUCTION"
+    }
+  ],
+  "private_provider_policy": "No generated private name is referenced. Public maxSatelliteConfiguration is unfolded to recover its actual chosen-existence proof. Old private RecoveryCertificate proofs are reviewed, not registered as public providers.",
+  "manuscript": {
+    "dispatch_path": "manuscript/main.tex",
+    "sha256": "ff4cd36b3fd63b16ca3e45a1f42b6b71399a18009ea6aa1b492e1b1b82f45999",
+    "modified": false,
+    "role": "MATHEMATICAL_AUTHORITY_V2_R1"
+  },
+  "baseline_source_changes": [],
+  "proposal_patches": [],
+  "republished_reference_repository": false
+}

@@ -1,0 +1,137 @@
+{
+  "contract_id": "SPHERE_BOUNDARY_ANNEX_W00_R1",
+  "baseline": {
+    "annex_release": "v0.6.2",
+    "annex_commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "manuscript_main_tex_sha256": "ff4cd36b3fd63b16ca3e45a1f42b6b71399a18009ea6aa1b492e1b1b82f45999"
+  },
+  "outputs": [
+    {
+      "output": "SOURCE/MathlibAnnex/Analysis/Convex/Body/Radial.lean",
+      "output_sha256": "6da45d7176456aa420349a5e01aa2efea81c50b16046b50f87e748d3b93eb359",
+      "kind": "new generalization with adapted or reused pinned proofs",
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "inputs": [
+        {
+          "path_in_dispatch": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Sphere/RadialExtension.lean",
+          "sha256": "da87920da97c82d84089e8991089f17f30ce14fb837c65ea3d90baee398af253"
+        },
+        {
+          "path_in_dispatch": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Sphere/Dimension.lean",
+          "sha256": "77927b2a729508ff8b5e30202510e9a62168e6b646a6d8909a8c322ab605121d"
+        },
+        {
+          "path_in_dispatch": "REFERENCE/MATHLIB/Mathlib/Analysis/Convex/Gauge.lean",
+          "sha256": "863b6419588f9ecafe86dad49ac2cdd574522bafdaf3d79b25d0291b4763ce1d"
+        },
+        {
+          "path_in_dispatch": "REFERENCE/MATHLIB/Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+          "sha256": "29f30a0831f99315b9c437dac16b706ddebe37536cc88b0be4b67d9d8d853f58"
+        }
+      ],
+      "modification_summary": "Asymmetric convex gauges replace unit-sphere normalization; actual radial map and dimension recovery."
+    },
+    {
+      "output": "SOURCE/MathlibAnnex/Analysis/Normed/Plucker/ConvexBoundaryAverage.lean",
+      "output_sha256": "d7e340f15cf3d2d2ef0ea0b729ad71c24510cdf575730c93be7f93cfbcdcc15c",
+      "kind": "new generalization with adapted or reused pinned proofs",
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "inputs": [
+        {
+          "path_in_dispatch": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Plucker/Average.lean",
+          "sha256": "f450a3f5c738498efd79b44b8c8aafd6eb16903b78bd7e156f651c2706c2933e"
+        },
+        {
+          "path_in_dispatch": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Plucker/BoundaryExtension.lean",
+          "sha256": "383bf769c7fb49df4acbe08d512002e7a42d91004fc6e62f42d49d832448a9e3"
+        },
+        {
+          "path_in_dispatch": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Calculus/FDeriv/SeminormBound.lean",
+          "sha256": "6581a2d6809d41cd95a40e57eca852154adc077d44c69154142f39b34034490e"
+        },
+        {
+          "path_in_dispatch": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Module/EquivalentSeminorm/Transport.lean",
+          "sha256": "335f3a472ebbc29fc092ec099388ef6fa4b423fe3ce8913b81332f1d30314800"
+        },
+        {
+          "path_in_dispatch": "REFERENCE/MATHLIB/Mathlib/MeasureTheory/Integral/Average.lean",
+          "sha256": "5cf142f700bade03ca6b46e726c0c474a59f5ff63577ef8245a22492723386e9"
+        }
+      ],
+      "modification_summary": "Independent volume weights; compact-set integrability; normalized measure; arbitrary-subset McShane; same-F witness with explicit closedness."
+    },
+    {
+      "output": "SOURCE/MathlibAnnex/Analysis/Normed/Plucker/ConvexBoundaryInvariance.lean",
+      "output_sha256": "80a17361df7f07e1d531c4190978097602e4cfd0be69dbf65d8f421097a6d329",
+      "kind": "new generalization with adapted or reused pinned proofs",
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "inputs": [
+        {
+          "path_in_dispatch": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Plucker/RadialAverage.lean",
+          "sha256": "1ed75ad8e157b298f9cad83d90b3c52ef9c741d2c18a38455444d57230b33a4b"
+        },
+        {
+          "path_in_dispatch": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Plucker/BodyInvariance.lean",
+          "sha256": "abc39b6777fa0e63b1ce522aae423f3e7ea084179946976d513dfc9d6a7bb7c9"
+        },
+        {
+          "path_in_dispatch": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Calculus/BilipschitzOrientation/Basic.lean",
+          "sha256": "261dab30b30d5a5702b1e929065f1df4107bdb7065c5b506cc0506b3064948b8"
+        },
+        {
+          "path_in_dispatch": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Calculus/BilipschitzOrientation/Constancy.lean",
+          "sha256": "ac1def7085667b088f820463c5cafbfcc53fd450ff7489c07fae85e506455344"
+        }
+      ],
+      "modification_summary": "One sign before N/A/F; inverse-null-image pullback; arbitrary-convex trace transfer; explicit model equivalences; two-direction weighted-body equality."
+    },
+    {
+      "output": "SOURCE/MathlibAnnex/Analysis/Normed/Plucker/Weighted.lean",
+      "output_sha256": "bafe0181db4156975ccc2cb64beaaaabab42df8d27cb8917834379645f664ef0",
+      "kind": "verbatim shared seed",
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "inputs": [
+        {
+          "path_in_dispatch": "SEED_SOURCE/MathlibAnnex/Analysis/Normed/Plucker/Weighted.lean",
+          "sha256": "bafe0181db4156975ccc2cb64beaaaabab42df8d27cb8917834379645f664ef0"
+        }
+      ],
+      "modification_summary": "No bytes changed."
+    },
+    {
+      "output": "SOURCE/MathlibAnnex/MeasureTheory/Integral/MaximalMinorConvexBoundary.lean",
+      "output_sha256": "7cdd64b552593650f9e0225203356c21eb0fe97f7077222203f503a87dec10da",
+      "kind": "new generalization with adapted or reused pinned proofs",
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "inputs": [
+        {
+          "path_in_dispatch": "REFERENCE/ANNEX/MathlibAnnex/MeasureTheory/Integral/MaximalMinorBoundary.lean",
+          "sha256": "3b7d1ebc3c867898609f7275779c8d5ef0aa6646bc04f964057958404c10f925"
+        },
+        {
+          "path_in_dispatch": "REFERENCE/ANNEX/MathlibAnnex/MeasureTheory/Integral/MaximalMinor.lean",
+          "sha256": "d4a85e67430153382acb696743570da463bd1269e4a2e3f26781e6cf663d20ea"
+        },
+        {
+          "path_in_dispatch": "REFERENCE/MATHLIB/Mathlib/Analysis/Normed/Module/FiniteDimension.lean",
+          "sha256": "29f678fceb142dc3500bef1cd6a0d6a18dbc4d20d2310c3c963a53cba5dfe4fe"
+        },
+        {
+          "path_in_dispatch": "REFERENCE/MATHLIB/Mathlib/Analysis/Convex/Measure.lean",
+          "sha256": "618eb3892a7d9b1d03cbfaf9efeed7603a9dff21665f4ef6927b76aa8f363308"
+        }
+      ],
+      "modification_summary": "Arbitrary compact convex domain; nearest-frontier estimate; public compact perturbation and boundary-null providers."
+    }
+  ],
+  "no_baseline_file_modified": true,
+  "source_reference_verification": "INPUT_DEEP_CHECK_PASS",
+  "upstream_license_texts_identical": true
+}

@@ -1,0 +1,195 @@
+{
+  "contract_id": "SPHERE_BOUNDARY_ANNEX_W00_R1",
+  "new_sources": [
+    {
+      "module_key": "C00",
+      "path": "SOURCE/MathlibAnnex/Analysis/Normed/Module/EquivalentSeminorm/BodyTransport.lean",
+      "sha256": "91ac69e3783e67edcbe004a2e4b8462ffc2b4a374f7f13498058813322e11faf",
+      "origin": "New W01 C-lane AI-assisted source candidate written for the owner-provided contract and manuscript. No execution certificate.",
+      "reference_reuse": [
+        {
+          "module": "MathlibAnnex.Analysis.Normed.Module.EquivalentSeminorm.Transport",
+          "path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Module/EquivalentSeminorm/Transport.lean",
+          "sha256": "335f3a472ebbc29fc092ec099388ef6fa4b423fe3ce8913b81332f1d30314800"
+        }
+      ],
+      "reuse_detail": "New proof or construction using the direct imported baseline/mathlib APIs.",
+      "license_reference": [
+        "LICENSES/ANNEX_LICENSE",
+        "LICENSES/MATHLIB_LICENSE"
+      ]
+    },
+    {
+      "module_key": "C01",
+      "path": "SOURCE/MathlibAnnex/Topology/MetricSpace/CompactIsometry.lean",
+      "sha256": "82be39b2696634b5b495822e90670b504357190de8c33fafcdc2cb8292422aef",
+      "origin": "New W01 C-lane AI-assisted source candidate written for the owner-provided contract and manuscript. No execution certificate.",
+      "reference_reuse": [],
+      "reuse_detail": "New proof or construction using the direct imported baseline/mathlib APIs.",
+      "license_reference": [
+        "LICENSES/ANNEX_LICENSE",
+        "LICENSES/MATHLIB_LICENSE"
+      ]
+    },
+    {
+      "module_key": "C02",
+      "path": "SOURCE/MathlibAnnex/Analysis/Convex/BoundaryChord.lean",
+      "sha256": "3f195f87732886fc954deb4722f798479edaac802e3515208fc9cb9cd3df352b",
+      "origin": "New W01 C-lane AI-assisted source candidate written for the owner-provided contract and manuscript. No execution certificate.",
+      "reference_reuse": [],
+      "reuse_detail": "New proof or construction using the direct imported baseline/mathlib APIs.",
+      "license_reference": [
+        "LICENSES/ANNEX_LICENSE",
+        "LICENSES/MATHLIB_LICENSE"
+      ]
+    },
+    {
+      "module_key": "C03",
+      "path": "SOURCE/MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/ConvexBoundaryGeometry.lean",
+      "sha256": "a2b033bdbd860d55b41543ed06bd26b1670bf34640dd87e3b71dd430bae8863b",
+      "origin": "New W01 C-lane AI-assisted source candidate written for the owner-provided contract and manuscript. No execution certificate.",
+      "reference_reuse": [
+        {
+          "module": "MathlibAnnex.Analysis.Normed.Affine.IsometryExtension.OpenConnected",
+          "path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/OpenConnected.lean",
+          "sha256": "310c616b8fddb9564dada72f3eab8550634db706e2b85ada8feee63ab7b83d0a"
+        }
+      ],
+      "reuse_detail": "Uses existing open-connected Mankiewicz; does not reprove or replace the existing integral/satellite construction.",
+      "license_reference": [
+        "LICENSES/ANNEX_LICENSE",
+        "LICENSES/MATHLIB_LICENSE"
+      ]
+    },
+    {
+      "module_key": "C04",
+      "path": "SOURCE/MathlibAnnex/Analysis/Normed/Plucker/NonexpansiveExtension.lean",
+      "sha256": "382b3c533d5d4857c6bb6441210cfd5d83db31da5e6c09d5ff95f14706ce6c51",
+      "origin": "New W01 C-lane AI-assisted source candidate written for the owner-provided contract and manuscript. No execution certificate.",
+      "reference_reuse": [
+        {
+          "module": "MathlibAnnex.Analysis.Normed.Plucker.LimitRecovery",
+          "path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Plucker/LimitRecovery.lean",
+          "sha256": "22cee7e78f9c85a5707fad2f6db5fc60b107ed6b49773eba5844826167e64e48"
+        }
+      ],
+      "reuse_detail": "The elementary epsilon sequence follows the existing LimitRecovery argument; no private mangled declaration is called.",
+      "license_reference": [
+        "LICENSES/ANNEX_LICENSE",
+        "LICENSES/MATHLIB_LICENSE"
+      ]
+    },
+    {
+      "module_key": "C05",
+      "path": "SOURCE/MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/ConvexBoundaryCoordinates.lean",
+      "sha256": "2d85d4d4834f995191c11adb2f96f031a8eec46b126374942eabaf9869622da6",
+      "origin": "New W01 C-lane AI-assisted source candidate written for the owner-provided contract and manuscript. No execution certificate.",
+      "reference_reuse": [
+        {
+          "module": "MathlibAnnex.Analysis.Normed.Sphere.MetricRigidity",
+          "path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Sphere/MetricRigidity.lean",
+          "sha256": "4d34a01932f617710d599879ed5beaa06be7be56648dcfab1d586eeb430c75a4"
+        }
+      ],
+      "reuse_detail": "Baseline coordinate/normalization APIs are reused; the old object-only sphere theorem is not substituted for a prescribed-map extension.",
+      "license_reference": [
+        "LICENSES/ANNEX_LICENSE",
+        "LICENSES/MATHLIB_LICENSE"
+      ]
+    },
+    {
+      "module_key": "C06",
+      "path": "SOURCE/MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/ConvexBoundary.lean",
+      "sha256": "37ba5df962fd933b520058a9b0024fede692e51b3db2784e2acd41323f1c056b",
+      "origin": "New W01 C-lane AI-assisted source candidate written for the owner-provided contract and manuscript. No execution certificate.",
+      "reference_reuse": [],
+      "reuse_detail": "New proof or construction using the direct imported baseline/mathlib APIs.",
+      "license_reference": [
+        "LICENSES/ANNEX_LICENSE",
+        "LICENSES/MATHLIB_LICENSE"
+      ]
+    },
+    {
+      "module_key": "C07",
+      "path": "SOURCE/MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/ConvexBoundaryCenters.lean",
+      "sha256": "259580b3e1616e4696845f3077d33a3ff00e8306d9a912db835c6bbd2553c366",
+      "origin": "New W01 C-lane AI-assisted source candidate written for the owner-provided contract and manuscript. No execution certificate.",
+      "reference_reuse": [],
+      "reuse_detail": "New proof or construction using the direct imported baseline/mathlib APIs.",
+      "license_reference": [
+        "LICENSES/ANNEX_LICENSE",
+        "LICENSES/MATHLIB_LICENSE"
+      ]
+    },
+    {
+      "module_key": "C08",
+      "path": "SOURCE/MathlibAnnex/Analysis/Normed/Sphere/IsometryExtension.lean",
+      "sha256": "89f4cbec873cb768c4fbf0b377034edaa8ec30d5652f390e919dda8464c0886f",
+      "origin": "New W01 C-lane AI-assisted source candidate written for the owner-provided contract and manuscript. No execution certificate.",
+      "reference_reuse": [
+        {
+          "module": "MathlibAnnex.Analysis.Normed.Sphere.MetricRigidity",
+          "path": "REFERENCE/ANNEX/MathlibAnnex/Analysis/Normed/Sphere/MetricRigidity.lean",
+          "sha256": "4d34a01932f617710d599879ed5beaa06be7be56648dcfab1d586eeb430c75a4"
+        }
+      ],
+      "reuse_detail": "Baseline coordinate/normalization APIs are reused; the old object-only sphere theorem is not substituted for a prescribed-map extension.",
+      "license_reference": [
+        "LICENSES/ANNEX_LICENSE",
+        "LICENSES/MATHLIB_LICENSE"
+      ]
+    },
+    {
+      "module_key": "C09",
+      "path": "SOURCE/MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/ConvexBoundaryGroup.lean",
+      "sha256": "dc96cf1aca43e9bf6a214566c01ec3c26dd62aca196b54340d5aa3954e0c01f9",
+      "origin": "New W01 C-lane AI-assisted source candidate written for the owner-provided contract and manuscript. No execution certificate.",
+      "reference_reuse": [],
+      "reuse_detail": "New proof or construction using the direct imported baseline/mathlib APIs.",
+      "license_reference": [
+        "LICENSES/ANNEX_LICENSE",
+        "LICENSES/MATHLIB_LICENSE"
+      ]
+    },
+    {
+      "module_key": "C10",
+      "path": "SOURCE/MathlibAnnex/Analysis/Normed/Affine/IsometryExtension/ConvexBoundaryVolume.lean",
+      "sha256": "7d7b216ac0e8b85efc89120f6d678ee760374881ac823e5cce9cafa9d37face4",
+      "origin": "New W01 C-lane AI-assisted source candidate written for the owner-provided contract and manuscript. No execution certificate.",
+      "reference_reuse": [],
+      "reuse_detail": "New proof or construction using the direct imported baseline/mathlib APIs.",
+      "license_reference": [
+        "LICENSES/ANNEX_LICENSE",
+        "LICENSES/MATHLIB_LICENSE"
+      ]
+    }
+  ],
+  "shared_definition_seed": {
+    "path_in_dispatch": "SEED_SOURCE/MathlibAnnex/Analysis/Normed/Plucker/Weighted.lean",
+    "sha256": "bafe0181db4156975ccc2cb64beaaaabab42df8d27cb8917834379645f664ef0",
+    "owner": "A",
+    "received": true,
+    "modified": false,
+    "included_as_C_owned_source": false
+  },
+  "baseline_and_mathlib": {
+    "pins": {
+      "annex_commit": "e2ef0930c9f036f67f2a9d831f4e74fc0af102ae",
+      "annex_tree": "50fb324ba6f089a9083fb577eb1b4546c801a464",
+      "lean_toolchain": "leanprover/lean4:v4.35.0",
+      "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "lake_manifest_sha256": "0160fed451d167ce527e31575f2ec27210fc81b20a038709de22d7bc6b4d18a3",
+      "manuscript_main_tex_sha256": "ff4cd36b3fd63b16ca3e45a1f42b6b71399a18009ea6aa1b492e1b1b82f45999",
+      "shared_seed_sha256": "bafe0181db4156975ccc2cb64beaaaabab42df8d27cb8917834379645f664ef0"
+    },
+    "reference_tree_modified": false,
+    "full_reference_repositories_repackaged": false,
+    "external_source_downloads": []
+  },
+  "manuscript": {
+    "sha256": "ff4cd36b3fd63b16ca3e45a1f42b6b71399a18009ea6aa1b492e1b1b82f45999",
+    "revision": "V2 R1",
+    "modified": false
+  },
+  "transitive_analytic_provider": "Existing integral and satellite work is to be consumed through the real B07/A providers. It is not copied, replaced or reimplemented in C."
+}

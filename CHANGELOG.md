@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.7.0 — Convex boundary rigidity
+
+Adds the ConvexBoundaryRigidity Project and 24 modules. A surjective boundary isometry of compact convex bodies extends pointwise to a unique surjective affine isometry carrying one body onto the other. The library retains the existing Sphere and Mankiewicz interfaces. The qualification covers 53 exact API types and 229 consumer examples. See the [qualification and manuscript coverage](VERIFICATION.md).
+
 ## v0.6.2 — Glimm–Sakai and von Neumann type decomposition
 
 Adds the Glimm–Sakai equivalences, projection and type decomposition results,

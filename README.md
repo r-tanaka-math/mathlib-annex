@@ -1,36 +1,17 @@
-# MathlibAnnex v0.6.2
+# MathlibAnnex v0.7.0
 
-MathlibAnnex is a Lean library of reusable mathematical declarations. This
-release uses Lean 4.35.0 and Mathlib revision
-`56a005855ea17e0b0958f73ec801ae140b0a1679` in the unchanged dependency lock.
+MathlibAnnex is a Lean library for functional analysis and geometry. It uses Lean 4.35.0 and Mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679`. The full dependency selection is recorded in the [Lake manifest](lake-manifest.json).
 
-Use the Glimm–Sakai entry for the internal type I, GCR and literal bidual
-equivalences, and the von Neumann entry for projection theory and type decomposition:
+## Convex boundary rigidity
 
 ```lean
-import MathlibAnnex.Projects.GlimmSakai
-import MathlibAnnex.Projects.VonNeumannTypeDecomposition
+import MathlibAnnex.Projects.ConvexBoundaryRigidity
 ```
 
-The nine [Project manifests](docs/projects/MATHLIBANNEX_PROJECT_SOURCE_MANIFESTS.json)
-cover Mankiewicz, Sphere Rigidity, Rosenberg, Pure State Homogeneity, Naimark,
-Geometric Structure Spaces, Lipschitz-homeomorphic Banach Spaces, Glimm–Sakai,
-and Von Neumann Type Decomposition. Each manifest identifies the imports-only
-entry, direct roots and complete source closure. Independently compiled
-production modules outside an entry, Audit modules and consumers remain included.
+Let C and D be compact convex sets with nonempty interiors in nontrivial finite-dimensional real normed spaces. Every isometric equivalence Δ between their boundaries extends pointwise to a unique surjective affine isometry of the ambient spaces. The extension maps C onto D. Uniqueness holds among all affine isometric equivalences agreeing with Δ on the boundary. The ambient spaces may be specified independently.
 
-Owner-final qualification passed 21 checks over 1,138 targets and 21,056
-compiled declarations, including 2,304 Glimm–Sakai task declarations. The
-qualified internal version was 0.7.0; the release version is 0.6.2.
-See [current verification](VERIFICATION.md) for the original run and exact
-qualification inheritance. Regular private source admission and the scoped
-[owner source grant](docs/releases/v0.6.2-source-permission.md) are recorded.
-The final public commit, tree, archive hashes and publication readback are
-recorded in the release assets. Authorization recorded in the source metadata
-is distinct from that publication-event record.
+The proof combines the existing integral and satellite results with a direct geometric argument. The independent recovery theorem for §8, the Sphere API and its zero-dimensional case remain available. The [convex boundary Project manifest](docs/projects/convex-boundary-rigidity.json) gives its entry, direct imports and complete source closure.
 
-The [license](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md) retain
-the original terms and attribution. Production-time candidate labels in Lean
-headers and historical notices remain unchanged; the later exact grant is
-explained in the permission record. Earlier release evidence is linked in the
-historical section of Verification and the preserved [Changelog](CHANGELOG.md).
+The [index of ten Projects](docs/projects/MATHLIBANNEX_PROJECT_SOURCE_MANIFESTS.json) also covers Mankiewicz, Sphere Rigidity, Rosenberg, Pure State Homogeneity, Naimark, Geometric Structure Spaces, Lipschitz-homeomorphic Banach Spaces, Glimm–Sakai and von Neumann Type Decomposition. Each Project can be imported separately. Use `import MathlibAnnex` for the library root.
+
+The [verification record](VERIFICATION.md) describes the 24 owner-final checks, the 53 exact API types and the extent of manuscript coverage. See the [changelog](CHANGELOG.md), [license](LICENSE), [third-party notices](THIRD_PARTY_NOTICES.md) and [v0.7.0 source-permission scope](docs/releases/v0.7.0-source-permission.md).

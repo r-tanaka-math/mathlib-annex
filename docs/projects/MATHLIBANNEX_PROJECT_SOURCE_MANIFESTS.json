@@ -1,60 +1,63 @@
 {
   "current_qualification": {
-    "publication_state": "PUBLICATION_AUTHORIZED",
-    "qualified_commit": "e81ace1cc133d9e765000d063610c4dc234ec545",
-    "qualified_internal_version": "0.7.0",
-    "qualified_tree": "8becc4e38642b72353a93786ee071872ee291bca",
-    "run": 42932125221,
-    "source_admission": "REGULAR_PRIVATE_SOURCE_ADMISSION",
-    "source_permission": "docs/releases/v0.6.2-source-permission.md",
-    "state": "OWNER_FINAL_PASS",
-    "version": "0.6.2"
+    "commit": "3c2972cc37ae93ef82f302e570926e2d6d4ea593",
+    "tree": "4f2e52d320b44c292ebef417b289ee6782aa699c",
+    "run": 47503974874,
+    "attempt": 1,
+    "job": 145624005409,
+    "receipt_sha256": "9ca8a79950529e40821a724741ce9686c33f15cfec1e5245300b3811c6de1998",
+    "state": "OWNER_FINAL_PASS"
   },
   "projects": [
     {
-      "bytes": 229431,
+      "bytes": 34461,
+      "path": "docs/projects/convex-boundary-rigidity.json",
+      "sha256": "38d3f56051aaf681afd10886d17e0868131cdbf7bc11fb45022aed9ea5520fa8"
+    },
+    {
+      "bytes": 229476,
       "path": "docs/projects/geometric-structure-spaces.json",
-      "sha256": "8625ec9477a43d0474a1325b2cc4684e6ae5c0cfd7b3906a09c099373b711abe"
+      "sha256": "7cb6999b0ad759008413948a3c8109ffd5d25abdb1bb8b1eb0a2f501f0a80351"
     },
     {
-      "bytes": 66833,
-      "path": "docs/projects/lipschitz-homeomorphic-banach-spaces.json",
-      "sha256": "6a5ffcb0bebb00f627ddc5cc5806a8db51a547595d793027d76816ca3a9aa045"
-    },
-    {
-      "bytes": 4694,
-      "path": "docs/projects/mankiewicz.json",
-      "sha256": "1967e8fecc5ed664e6f3c1ad4534aa8725c2502e6f5afd79389230d22c85b21a"
-    },
-    {
-      "bytes": 172755,
-      "path": "docs/projects/naimark.json",
-      "sha256": "4c4688d0c69e22e1041357f0b4bf36cc0203deae9df9ce4505d50da5e2e6bb89"
-    },
-    {
-      "bytes": 109050,
-      "path": "docs/projects/pure-state-homogeneity.json",
-      "sha256": "b53b06060ce0f65fe0073ec03d851ab0d3574fc424f2a7766ecfb64eab92aa50"
-    },
-    {
-      "bytes": 35315,
-      "path": "docs/projects/rosenberg.json",
-      "sha256": "a5bb548f6875e554f73a7cc76cbb31ed2b5a96da07b8c3371a52110825435cec"
-    },
-    {
-      "bytes": 22954,
-      "path": "docs/projects/sphere-rigidity.json",
-      "sha256": "17fb299e10a1094e4cf399511c778c34c1064757347b6a49c51baa8d6fbd9644"
-    },
-    {
-      "bytes": 202556,
+      "bytes": 202601,
       "path": "docs/projects/glimm-sakai.json",
-      "sha256": "0be129ec799831f4ae1594f0203ec4bb02ba8be314e231d13a21c9c8230e3bf1"
+      "sha256": "b9a08782f40694433c938c630375a14c54175ffe2a5ed65db8b919fe67c11fce"
     },
     {
-      "bytes": 65129,
+      "bytes": 66878,
+      "path": "docs/projects/lipschitz-homeomorphic-banach-spaces.json",
+      "sha256": "cd8f4ec98b30a72adf9786f709624fbcd0ee349f52a4e1c7e4704e226a18cb64"
+    },
+    {
+      "bytes": 4739,
+      "path": "docs/projects/mankiewicz.json",
+      "sha256": "9e5adde8704d97629312fde0bba7814594eeeaf6c397de1dd24b172f951211a9"
+    },
+    {
+      "bytes": 172800,
+      "path": "docs/projects/naimark.json",
+      "sha256": "62d0e0fe036ec35026eab92ce4cee49bb981d414bc5b895a094a355f23f5b064"
+    },
+    {
+      "bytes": 109095,
+      "path": "docs/projects/pure-state-homogeneity.json",
+      "sha256": "c605e1f4b8b87ffeac5b3ce5c3f42a2e3f022c27c3490b19bd28d271c9a17b45"
+    },
+    {
+      "bytes": 35360,
+      "path": "docs/projects/rosenberg.json",
+      "sha256": "3efff5d710cba2f58737f0e0f9b79416db9fa61435bce06135539dff6b213e26"
+    },
+    {
+      "bytes": 22999,
+      "path": "docs/projects/sphere-rigidity.json",
+      "sha256": "0631a2adaa5ca521fd5eefe600cd61c5a55fc6185e3c49ffe4e09732fa1d04ea"
+    },
+    {
+      "bytes": 65174,
       "path": "docs/projects/von-neumann-type-decomposition.json",
-      "sha256": "fb4ddb4d20b208e3e154dbd3d625db3d1d6c882b34a3afa46b28df20809f9d7e"
+      "sha256": "55ce1335446ca14d20376cddfa68fa2a3b5921b58fde3faa613ef7e96d983641"
     }
   ],
   "record_type": "MATHLIBANNEX_PROJECT_SOURCE_MANIFESTS"

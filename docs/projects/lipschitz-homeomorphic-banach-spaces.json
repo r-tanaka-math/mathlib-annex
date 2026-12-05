@@ -1,22 +1,22 @@
 {
-  "candidate_package_version": "0.6.2",
+  "candidate_package_version": "0.7.0",
   "compiled_axiom_policy": {
     "allowlist": [
       "Classical.choice",
       "Quot.sound",
       "propext"
     ],
-    "result": "PASS",
+    "result": "RELEASE_WIDE_PASS",
     "root": "MathlibAnnex"
   },
   "current_qualification": {
+    "commit": "3c2972cc37ae93ef82f302e570926e2d6d4ea593",
+    "tree": "4f2e52d320b44c292ebef417b289ee6782aa699c",
+    "run": 47503974874,
     "attempt": 1,
-    "commit": "e81ace1cc133d9e765000d063610c4dc234ec545",
-    "job": 130233208577,
-    "receipt_sha256": "f63ae2faa6e07b7e22d8dc79194c7f691863e6f22db3253436a892ec683ca8eb",
-    "run": 42932125221,
-    "state": "OWNER_FINAL_PASS",
-    "tree": "8becc4e38642b72353a93786ee071872ee291bca"
+    "job": 145624005409,
+    "receipt_sha256": "9ca8a79950529e40821a724741ce9686c33f15cfec1e5245300b3811c6de1998",
+    "state": "OWNER_FINAL_PASS"
   },
   "dependency_lock": {
     "bytes": 3163,
@@ -62,15 +62,15 @@
       "examples/ImportLipValidation.lean"
     ]
   },
-  "formalization_source_state": "ADMITTED_SOURCE",
+  "formalization_source_state": "QUALIFIED_SOURCE_METADATA_PROJECTION",
   "interface_lineage": "VERIFIED_DISPATCH_STARTER_TO_QUALIFIED_SOURCE",
   "lean_toolchain": "leanprover/lean4:v4.35.0",
   "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
   "original_contribution_release_license": "Previously released Lip source retains the grant recorded for v0.6.0.",
-  "package_version": "0.6.2",
+  "package_version": "0.7.0",
   "project_id": "lipschitz-homeomorphic-banach-spaces",
   "project_slug": "lipschitz-homeomorphic-banach-spaces",
-  "publication_state": "PUBLICATION_AUTHORIZED",
+  "publication_state": "PREPARED_FOR_EXACT_OWNER_DECISION",
   "qualified_internal_version": "0.7.0",
   "record_type": "MATHLIBANNEX_PROJECT_SOURCE_MANIFEST",
   "resolved_closure_digest": "53d6000d16d1d5e8060e9116769c61a5e2f08475181be508578d5bda62e4a997",
@@ -1604,7 +1604,7 @@
     "BanachGeometry.WeakSequences.C0DualIsometry"
   ],
   "schema_revision": 3,
-  "source_admission": "REGULAR_PRIVATE_SOURCE_ADMISSION",
+  "source_admission": "ACCEPTED_SOURCE_S_PRIVATE_NATIVE",
   "source_module_count": 159,
-  "source_permission": "docs/releases/v0.6.2-source-permission.md"
+  "source_permission": "docs/releases/v0.7.0-source-permission.md"
 }
