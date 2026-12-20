@@ -1,30 +1,35 @@
 {
-  "record_type": "MATHLIBANNEX_OWNER_FINAL_SUMMARY",
-  "version": "0.7.0",
-  "qualified_internal_version": "0.7.0",
-  "run": 47503974874,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
   "attempt": 1,
-  "job": 145624005409,
-  "qualified_commit": "3c2972cc37ae93ef82f302e570926e2d6d4ea593",
-  "qualified_tree": "4f2e52d320b44c292ebef417b289ee6782aa699c",
-  "schema": "mathlibannex.github-release-qualification-receipt.v10-convex-boundary",
-  "qualification": "PASS",
-  "original_receipt_sha256": "9ca8a79950529e40821a724741ce9686c33f15cfec1e5245300b3811c6de1998",
-  "seal_sha256": "9440e9d25920e401c8a08adab35f0db2f3cdc012043adcbea5b08f0c99bdeed2",
-  "catalog_sha256": "a2b01026cb126c5defe369f96a0e0d7b969353e73b69b47881446f22393fc418",
+  "catalog_sha256": "81e9945e0b5927d73699cd095b4d5f4ef9e180a351199a82a844a0a124795f0a",
+  "census_modules": 1655,
   "checks": {
+    "all_origin_kernel_and_ir": "PASS",
     "build": "PASS",
     "cleanliness": "PASS",
+    "compatibility_examples": "PASS",
     "compiled_axiom_audit": "PASS",
     "complete_source_coverage": "PASS",
     "convex_boundary_consumers": "PASS",
     "convex_boundary_project_import": "PASS",
     "convex_boundary_types_and_origin_axioms": "PASS",
     "downstream_import": "PASS",
+    "fpp_consumers": "PASS",
+    "fpp_r4_types_bodies_routes": "PASS",
     "glimm_sakai_entry_import": "PASS",
+    "gss_c3_structural_types": "PASS",
     "gss_project_entry_import": "PASS",
     "gss_public_census": "PASS",
     "identity": "PASS",
+    "joint_collision_payloads": "PASS",
+    "joint_consumers": "PASS",
+    "joint_entry_imports": "PASS",
+    "joint_local_harness_binding": "PASS",
+    "joint_source_graph": "PASS",
     "lip_project_entry_import": "PASS",
     "lip_public_census": "PASS",
     "naimark_entry_import": "PASS",
@@ -38,27 +43,9 @@
     "von_neumann_type_decomposition_entry_import": "PASS",
     "whole_kernel_types": "PASS"
   },
-  "qualified_targets": 1163,
-  "census_modules": 1150,
-  "declarations": 21405,
-  "facades": 13,
-  "project_count": 10,
-  "new_modules": 24,
-  "new_origin_declarations": 349,
-  "exact_expected_types": 53,
-  "consumer_files": 101,
-  "consumer_examples": 229,
-  "consumer_groups": 28,
-  "module_execution_counts": {
-    "CHECKPOINT_RESTORED": 1163,
-    "FRESH": 0,
-    "INHERITED": 0
-  },
-  "execution_mode": "CHECKPOINT_ASSISTED_BOOTSTRAP",
+  "controller_lean": "NOT_RUN",
+  "declarations": 33519,
   "environment": {
-    "lean": "leanprover/lean4:v4.35.0",
-    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
-    "lock_sha256": "0160fed451d167ce527e31575f2ec27210fc81b20a038709de22d7bc6b4d18a3",
     "dependency_pins": {
       "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
       "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
@@ -69,39 +56,52 @@
       "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
       "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
       "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
-    }
+    },
+    "lean": "leanprover/lean4:v4.35.0",
+    "lock_sha256": "0160fed451d167ce527e31575f2ec27210fc81b20a038709de22d7bc6b4d18a3",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679"
   },
-  "allowed_axioms": [
-    "Classical.choice",
-    "Quot.sound",
-    "propext"
-  ],
+  "execution_mode": "CHECKPOINT_ASSISTED_BOOTSTRAP",
+  "facades": 15,
+  "finalization": "FINALIZED",
   "forbidden_axioms": 0,
-  "technical": {
-    "run": 47499095118,
-    "attempt": 1,
-    "job": 145608816936,
-    "qualified_commit": "3c2972cc37ae93ef82f302e570926e2d6d4ea593",
-    "qualified_tree": "4f2e52d320b44c292ebef417b289ee6782aa699c",
-    "schema": "annex.private-technical-closure.v1",
-    "qualification": "TECHNICAL_CLOSED",
-    "original_receipt_sha256": "148553c175a3ef0e5d76e3c9778e3435448e7cfe793b02050bf486445f7c310f",
-    "seal_sha256": "4353553f7ff781f1d2354c11f3292342d543abf23fb6867c5beeb38f6260ff61",
-    "catalog_sha256": "fbde81b8dbc4ccefe9917a0ca8141d422e49cfd7326ac7287195101f81f67d41"
+  "historical_summary": "docs/qualification/history/v0.7.0-owner-final.json",
+  "independent_clean_single_runner": "NOT_RUN",
+  "job": 156005486984,
+  "module_execution_counts": {
+    "CHECKPOINT_RESTORED": 1670,
+    "FRESH": 0,
+    "INHERITED": 0
   },
-  "technical_campaign_counts": {
-    "fresh_compiles": 26,
-    "restored_only": 1137
+  "native_admission": {
+    "scope": "PRIVATE_ACCEPTED_SOURCE_BEFORE_PUBLIC_METADATA",
+    "source_tree": "1de07b4c8da2e1a6dbc4bc821d9765ae3efd8b42"
   },
   "original_receipt_flags": {
-    "owner_acceptance": false,
     "formal_public_admission": false,
-    "public_deployment": "NOT_PERFORMED"
+    "owner_acceptance": false,
+    "public_deployment": "NOT_PERFORMED",
+    "source_exposition_review": "NOT_RUN"
   },
-  "source_grant": "NOT_GRANTED_BY_QUALIFICATION; exact grant recorded separately",
-  "publication": "NOT_AUTHORIZED_BY_QUALIFICATION; exact publication decision recorded separately",
-  "native_admission": "SEPARATE_EXACT_NATIVE_RECORDS_REQUIRED",
-  "historical_summary": "docs/qualification/history/v0.6.2-owner-final.json",
-  "controller_lean": "NOT_RUN",
-  "independent_clean_single_runner": "NOT_RUN"
+  "original_receipt_sha256": "61461f9a5f1195933ea0bc7ca7036bc3f1d58698ab0fcddbb289c9a4333e12b4",
+  "project_count": 12,
+  "publication": "PREPARED_FOR_EXACT_OWNER_DECISION",
+  "qualification": "PASS",
+  "qualified_commit": "ec1efc39b27a27eedee9f236d4d914297e99d0fb",
+  "qualified_internal_version": "0.8.0",
+  "qualified_targets": 1670,
+  "qualified_tree": "ef0e62bd6ca0d0dfccbdd1790a4d5cf43d074a69",
+  "record_type": "MATHLIBANNEX_OWNER_FINAL_SUMMARY",
+  "run": 50559153890,
+  "schema": "mathlibannex.github-release-qualification-receipt.v11-joint",
+  "seal_sha256": "8be8403c95f15991e998cdc55866f0c674f4a02ca4e78b55c090959af147543d",
+  "source_grant": "Separate exact decision required for new contributions",
+  "technical": {
+    "attempt": 1,
+    "job": 155798899989,
+    "qualification": "TECHNICAL_CLOSED",
+    "receipt_sha256": "3e70698aacc047f88a9763a83b0bd4dab16da2a1596fe1512712f56506c1ab66",
+    "run": 50492774238
+  },
+  "version": "0.8.0"
 }

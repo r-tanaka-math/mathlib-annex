@@ -1,0 +1,1229 @@
+{
+  "candidate_package_version": "0.8.0",
+  "compiled_axiom_policy": {
+    "allowlist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "result": "RELEASE_WIDE_PASS",
+    "root": "MathlibAnnex"
+  },
+  "current_qualification": {
+    "attempt": 1,
+    "commit": "ec1efc39b27a27eedee9f236d4d914297e99d0fb",
+    "job": 156005486984,
+    "receipt_sha256": "61461f9a5f1195933ea0bc7ca7036bc3f1d58698ab0fcddbb289c9a4333e12b4",
+    "run": 50559153890,
+    "state": "OWNER_FINAL_PASS",
+    "tree": "ef0e62bd6ca0d0dfccbdd1790a4d5cf43d074a69"
+  },
+  "dependency_lock": {
+    "bytes": 3163,
+    "path": "lake-manifest.json",
+    "sha256": "0160fed451d167ce527e31575f2ec27210fc81b20a038709de22d7bc6b4d18a3"
+  },
+  "digest_encoding": {
+    "algorithm": "SHA-256",
+    "direct_root_digest": "canonical JSON of direct_project_modules",
+    "json": "UTF-8, sorted object keys, compact separators, Unicode unescaped, trailing LF",
+    "resolved_closure_digest": "canonical JSON of {modules: resolved_mathlibannex_import_closure, edges: resolved_import_edges}"
+  },
+  "direct_project_modules": [
+    "MathlibAnnex.Analysis.Nonexpansive.Commuting",
+    "MathlibAnnex.Analysis.Nonexpansive.CompactDetector",
+    "MathlibAnnex.Analysis.Nonexpansive.FullCandidateHistory",
+    "MathlibAnnex.Analysis.Nonexpansive.NonnegativeComparison",
+    "MathlibAnnex.Analysis.Nonexpansive.ReflexiveSmallSlices",
+    "MathlibAnnex.Analysis.Nonexpansive.Reflexivity",
+    "MathlibAnnex.Analysis.Nonexpansive.ResponseBounds",
+    "MathlibAnnex.Analysis.Nonexpansive.ResponseRestriction",
+    "MathlibAnnex.Analysis.Nonexpansive.WeakProperty"
+  ],
+  "direct_root_digest": "48e50d8aa2fbb51432f5e6d07d6290ff17f85acdaed8ba53fe62524511d8affb",
+  "display_name": "Nonexpansive fixed points",
+  "entry_module": {
+    "bytes": 772,
+    "module": "MathlibAnnex.Projects.NonexpansiveFixedPoints",
+    "path": "MathlibAnnex/Projects/NonexpansiveFixedPoints.lean",
+    "sha256": "bdcfd58848b3b31a41c401701d4d6d9609465a804096405506370104a11cf826"
+  },
+  "entry_scope": "IMPORT_NAVIGATION_FACADE_NO_DECLARATIONS",
+  "excluded_module_roles": {
+    "AGGREGATE_ONLY": [
+      "MathlibAnnex"
+    ],
+    "AUDIT": [],
+    "FIXTURE": [],
+    "PROJECT_FACADE": [
+      "MathlibAnnex.Projects.NonexpansiveFixedPoints"
+    ],
+    "TEST": [
+      "examples/ImportNonexpansiveFixedPoints.lean"
+    ]
+  },
+  "formalization_source_state": "QUALIFIED_SOURCE_METADATA_PROJECTION",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "package_version": "0.8.0",
+  "project_slug": "nonexpansive-fixed-points",
+  "publication_state": "PREPARED_FOR_EXACT_OWNER_DECISION",
+  "qualified_internal_version": "0.8.0",
+  "record_type": "MATHLIBANNEX_PROJECT_SOURCE_MANIFEST",
+  "resolved_closure_digest": "2822af22e39e4a06a602eb36d8a5ac9b65af7eea68dd8881dc56547850a7f152",
+  "resolved_import_edges": {
+    "MathlibAnnex.Analysis.Convex.Slice": [],
+    "MathlibAnnex.Analysis.Convex.Tree.Basic": [],
+    "MathlibAnnex.Analysis.Convex.Tree.Deficit": [
+      "MathlibAnnex.Analysis.Convex.Tree.Basic"
+    ],
+    "MathlibAnnex.Analysis.Convex.Tree.Slice": [
+      "MathlibAnnex.Analysis.Convex.Slice",
+      "MathlibAnnex.Analysis.Convex.Tree.Deficit"
+    ],
+    "MathlibAnnex.Analysis.LocallyConvex.FiniteApproximation": [],
+    "MathlibAnnex.Analysis.Nonexpansive.AdaptiveConvexPrefix": [],
+    "MathlibAnnex.Analysis.Nonexpansive.AdaptiveParentReturn": [
+      "MathlibAnnex.Analysis.Nonexpansive.AdaptiveSelection"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.AdaptiveRun": [],
+    "MathlibAnnex.Analysis.Nonexpansive.AdaptiveSelection": [
+      "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariantData",
+      "MathlibAnnex.Analysis.Nonexpansive.AdaptiveRun",
+      "MathlibAnnex.Analysis.Nonexpansive.AdaptiveConvexPrefix"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.Anchor": [
+      "MathlibAnnex.Analysis.Nonexpansive.TailMapSemigroup",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakNestedConvexHull",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakCompactness"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.AnchorAdaptiveSelection": [
+      "MathlibAnnex.Analysis.Nonexpansive.Anchor",
+      "MathlibAnnex.Analysis.Nonexpansive.AdaptiveSelection"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.BlockBefore": [
+      "MathlibAnnex.Analysis.Nonexpansive.SubtreeErrors",
+      "MathlibAnnex.Analysis.Nonexpansive.SwitchingScalar"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.BlockEstimates": [
+      "MathlibAnnex.Analysis.Nonexpansive.BlockBefore",
+      "MathlibAnnex.Analysis.Nonexpansive.SwitchingBlocks",
+      "MathlibAnnex.Analysis.Nonexpansive.TransmittedSubtreeErrors"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.BlockResponse": [
+      "MathlibAnnex.Analysis.Nonexpansive.SwitchingBlocks",
+      "MathlibAnnex.Analysis.Convex.Tree.Basic"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.BranchContradiction": [
+      "MathlibAnnex.Analysis.Nonexpansive.DenseDifferences",
+      "MathlibAnnex.Analysis.Nonexpansive.FeasibleBranch",
+      "MathlibAnnex.Analysis.Nonexpansive.FunctionalVanishing",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakBranchIntersection"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.Bruck": [
+      "MathlibAnnex.Analysis.Nonexpansive.BruckAverage",
+      "MathlibAnnex.Analysis.Nonexpansive.BruckFinite",
+      "MathlibAnnex.Analysis.Nonexpansive.BruckReduction"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.BruckAverage": [],
+    "MathlibAnnex.Analysis.Nonexpansive.BruckFinite": [
+      "MathlibAnnex.Analysis.Nonexpansive.BruckPrinciple"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.BruckOrbit": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeakSelfMap",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakReduction",
+      "MathlibAnnex.Analysis.Nonexpansive.GeneratedMaps"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.BruckPrinciple": [
+      "MathlibAnnex.Analysis.Nonexpansive.BruckOrbit"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.BruckReduction": [
+      "MathlibAnnex.Analysis.Nonexpansive.SeparableInvariant"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidateAncestors": [
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateStages",
+      "MathlibAnnex.Analysis.Nonexpansive.BlockBefore"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidateDetectors": [
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateLedgerJoin",
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateAncestors"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidateLabels": [
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateStages",
+      "MathlibAnnex.Analysis.Nonexpansive.GlobalCandidateOrdinals"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidateLedger": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeightedTree",
+      "MathlibAnnex.Analysis.Nonexpansive.PredictionCompact",
+      "MathlibAnnex.Analysis.Nonexpansive.FinitePrefixEmbedding"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidateLedgerJoin": [
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateLabels",
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateLevelHistory",
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateLedger"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidateLevel": [
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateSelection",
+      "MathlibAnnex.Analysis.Nonexpansive.FrontierFromGroups"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidateLevelHistory": [
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateLevel",
+      "MathlibAnnex.Analysis.Nonexpansive.ParentReturnHistory",
+      "MathlibAnnex.Analysis.Nonexpansive.FinitePrefixEmbedding",
+      "MathlibAnnex.Analysis.Nonexpansive.ListRunPrefix"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidatePredictions": [
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateLedgerJoin",
+      "MathlibAnnex.Analysis.Nonexpansive.PrefixPredictionReindex",
+      "MathlibAnnex.Analysis.Nonexpansive.LedgerPredictionLimits"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidatePreparation": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeakCompactDetector",
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateThreshold",
+      "MathlibAnnex.Analysis.Nonexpansive.TailMaps",
+      "MathlibAnnex.Analysis.Nonexpansive.TreeFrontier",
+      "MathlibAnnex.Analysis.Nonexpansive.PrefixPredictionOutputs"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidateRecords": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeakNormalizedData",
+      "MathlibAnnex.Analysis.Nonexpansive.TreeFrontier",
+      "MathlibAnnex.Analysis.Nonexpansive.PrefixPredictionOutputs",
+      "MathlibAnnex.Analysis.Nonexpansive.TreeBudget",
+      "MathlibAnnex.Analysis.Nonexpansive.TailMaps"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidateSelection": [
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateRecords",
+      "MathlibAnnex.Analysis.Nonexpansive.CandidatePreparation",
+      "MathlibAnnex.Analysis.Nonexpansive.SequentialHistory",
+      "MathlibAnnex.Analysis.Nonexpansive.AdaptiveParentReturn",
+      "MathlibAnnex.Analysis.Nonexpansive.PositiveParentReturn",
+      "MathlibAnnex.Analysis.Nonexpansive.AnchorAdaptiveSelection"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidateStages": [
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateLevel",
+      "MathlibAnnex.Analysis.Nonexpansive.FrontierTower",
+      "MathlibAnnex.Analysis.Nonexpansive.TerminalSequence"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidateThreshold": [],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidateTolerance": [
+      "MathlibAnnex.Analysis.Nonexpansive.TreeBudget",
+      "MathlibAnnex.Analysis.Nonexpansive.TreeTolerance"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CandidateTreeTolerance": [
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateLabels",
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateTolerance"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CommonTerminal": [],
+    "MathlibAnnex.Analysis.Nonexpansive.Commuting": [
+      "MathlibAnnex.Analysis.Nonexpansive.GeometricFixedPoint",
+      "MathlibAnnex.Analysis.Nonexpansive.Bruck"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CompactDetector": [
+      "MathlibAnnex.Analysis.Nonexpansive.Diametral",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakCompactDetector"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.CompactMapSemigroup": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeakSelfMap",
+      "MathlibAnnex.Analysis.Nonexpansive.PointwiseWeakApproximation"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.Definitions": [],
+    "MathlibAnnex.Analysis.Nonexpansive.DenseDifferences": [
+      "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariantData"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.Diametral": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeakDiametral"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.FeasibleBranch": [
+      "MathlibAnnex.Analysis.Nonexpansive.OrderedTree"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.FinitePrefixEmbedding": [],
+    "MathlibAnnex.Analysis.Nonexpansive.FiniteWitness": [
+      "MathlibAnnex.Analysis.Nonexpansive.SwitchingBlocks",
+      "MathlibAnnex.Analysis.Nonexpansive.WeightedDeficit"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.FrontierFromGroups": [
+      "MathlibAnnex.Analysis.Nonexpansive.OrderedGroupConcat",
+      "MathlibAnnex.Analysis.Nonexpansive.TreeFrontier"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.FrontierTower": [
+      "MathlibAnnex.Analysis.Nonexpansive.TreeFrontier"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.FullCandidateHistory": [
+      "MathlibAnnex.Analysis.Nonexpansive.TreeProducer"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.FullCandidateWeights": [
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateLedgerJoin"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.FunctionalVanishing": [],
+    "MathlibAnnex.Analysis.Nonexpansive.GeneratedMaps": [
+      "MathlibAnnex.Analysis.Nonexpansive.Resolvents"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.GeometricFixedPoint": [
+      "MathlibAnnex.Analysis.Nonexpansive.BlockResponse",
+      "MathlibAnnex.Analysis.Nonexpansive.TreeProducer",
+      "MathlibAnnex.Analysis.Nonexpansive.SimultaneousEstimates",
+      "MathlibAnnex.Analysis.Nonexpansive.ResponseLimit",
+      "MathlibAnnex.Analysis.Nonexpansive.LevelVanishing",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakAnalysis",
+      "MathlibAnnex.Analysis.Nonexpansive.OriginalNorm",
+      "MathlibAnnex.Analysis.Convex.Tree.Slice"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.GlobalCandidateOrdinals": [],
+    "MathlibAnnex.Analysis.Nonexpansive.LedgerPredictionLimits": [
+      "MathlibAnnex.Analysis.Nonexpansive.PredictionCutoff",
+      "MathlibAnnex.Analysis.Nonexpansive.BlockEstimates"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.LevelVanishing": [
+      "MathlibAnnex.Analysis.Nonexpansive.SwitchingTreeData",
+      "MathlibAnnex.Analysis.Nonexpansive.BranchContradiction"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.ListRunPrefix": [],
+    "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariant": [
+      "MathlibAnnex.Analysis.Nonexpansive.SeparableInvariant",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakCompactness"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariantData": [
+      "MathlibAnnex.Analysis.Nonexpansive.Definitions"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.NonnegativeComparison": [
+      "MathlibAnnex.Analysis.Nonexpansive.NonnegativeTreeProducer"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.NonnegativeTreeProducer": [
+      "MathlibAnnex.Analysis.Nonexpansive.FullCandidateWeights",
+      "MathlibAnnex.Analysis.Nonexpansive.TreeProducer"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.NormalizedContradiction": [
+      "MathlibAnnex.Analysis.Nonexpansive.TreeProducer",
+      "MathlibAnnex.Analysis.Nonexpansive.TreeFiniteWitness",
+      "MathlibAnnex.Analysis.Nonexpansive.BranchContradiction"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.OrderedGroupConcat": [],
+    "MathlibAnnex.Analysis.Nonexpansive.OrderedTree": [],
+    "MathlibAnnex.Analysis.Nonexpansive.OrderedTreeIntervals": [
+      "MathlibAnnex.Analysis.Nonexpansive.OrderedTree"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.OriginalNorm": [
+      "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariantData"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.ParentReturnHistory": [
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateSelection"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.PointwiseWeakApproximation": [],
+    "MathlibAnnex.Analysis.Nonexpansive.PositiveParentReturn": [
+      "MathlibAnnex.Analysis.Nonexpansive.AdaptiveParentReturn"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.PredictionCompact": [],
+    "MathlibAnnex.Analysis.Nonexpansive.PredictionCutoff": [
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateLedger",
+      "MathlibAnnex.Analysis.Nonexpansive.PredictionOutputs"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.PredictionOutputs": [
+      "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariantData",
+      "MathlibAnnex.Analysis.Nonexpansive.TreeEvaluation",
+      "MathlibAnnex.Analysis.Nonexpansive.PredictionCompact"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.PrefixPredictionOutputs": [
+      "MathlibAnnex.Analysis.Nonexpansive.PredictionOutputs"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.PrefixPredictionReindex": [
+      "MathlibAnnex.Analysis.Nonexpansive.PrefixPredictionOutputs"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.Reduction": [
+      "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariant",
+      "MathlibAnnex.Analysis.Nonexpansive.ScalarNormalization",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakMetric"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.ReflexiveFixedPoint": [
+      "MathlibAnnex.Analysis.Nonexpansive.OriginalNorm",
+      "MathlibAnnex.Analysis.Nonexpansive.Reduction",
+      "MathlibAnnex.Analysis.Nonexpansive.NormalizedContradiction"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.ReflexiveSmallSlices": [
+      "MathlibAnnex.Analysis.Nonexpansive.GeometricFixedPoint",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakSmallSlices",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakCompactness"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.Reflexivity": [
+      "MathlibAnnex.Analysis.Nonexpansive.ReflexiveFixedPoint",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakReduction",
+      "MathlibAnnex.Analysis.Normed.Operator.WeakCompact"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.Resolvents": [],
+    "MathlibAnnex.Analysis.Nonexpansive.ResponseBounds": [
+      "MathlibAnnex.Analysis.Nonexpansive.GeometricFixedPoint"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.ResponseLimit": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeakMetric",
+      "MathlibAnnex.Analysis.Convex.Tree.Deficit"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.ResponseRestriction": [
+      "MathlibAnnex.Analysis.Nonexpansive.ResponseLimit",
+      "MathlibAnnex.Analysis.Convex.Tree.Slice"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.ScalarNormalization": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeakCompactness"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.SeparableInvariant": [
+      "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariantData"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.SequentialHistory": [],
+    "MathlibAnnex.Analysis.Nonexpansive.SimultaneousEstimates": [
+      "MathlibAnnex.Analysis.Nonexpansive.TreeFiniteWitness"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.SubtreeErrors": [
+      "MathlibAnnex.Analysis.Nonexpansive.SubtreeEvaluation"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.SubtreeEvaluation": [
+      "MathlibAnnex.Analysis.Nonexpansive.TreeEvaluation"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.SwitchingBlocks": [
+      "MathlibAnnex.Analysis.Nonexpansive.SwitchingStates",
+      "MathlibAnnex.Analysis.Nonexpansive.OrderedTreeIntervals"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.SwitchingNorm": [],
+    "MathlibAnnex.Analysis.Nonexpansive.SwitchingScalar": [],
+    "MathlibAnnex.Analysis.Nonexpansive.SwitchingStates": [
+      "MathlibAnnex.Analysis.Nonexpansive.TreeEvaluation",
+      "MathlibAnnex.Analysis.Nonexpansive.SwitchingNorm"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.SwitchingTreeData": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeakNormalizedData",
+      "MathlibAnnex.Analysis.Nonexpansive.BlockEstimates",
+      "MathlibAnnex.Analysis.Nonexpansive.TerminalSequence",
+      "MathlibAnnex.Analysis.Nonexpansive.TreeBudget",
+      "MathlibAnnex.Analysis.Nonexpansive.TreeTolerance"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.TailMapSemigroup": [
+      "MathlibAnnex.Analysis.Nonexpansive.CompactMapSemigroup",
+      "MathlibAnnex.Analysis.Nonexpansive.TailMaps"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.TailMaps": [
+      "MathlibAnnex.Analysis.Nonexpansive.GeneratedMaps"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.TerminalSequence": [
+      "MathlibAnnex.Analysis.Nonexpansive.GeneratedMaps"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.TransmittedSubtreeErrors": [
+      "MathlibAnnex.Analysis.Nonexpansive.SubtreeEvaluation",
+      "MathlibAnnex.Analysis.Nonexpansive.SubtreeErrors"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.TreeBudget": [
+      "MathlibAnnex.Analysis.Nonexpansive.OrderedTree"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.TreeEvaluation": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeightedTree"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.TreeFiniteWitness": [
+      "MathlibAnnex.Analysis.Nonexpansive.SwitchingTreeData",
+      "MathlibAnnex.Analysis.Nonexpansive.FiniteWitness",
+      "MathlibAnnex.Analysis.Nonexpansive.TreeTerminal",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakCommonTerminal",
+      "MathlibAnnex.Analysis.Nonexpansive.FeasibleBranch"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.TreeFrontier": [
+      "MathlibAnnex.Analysis.Nonexpansive.TreeEvaluation"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.TreeProducer": [
+      "MathlibAnnex.Analysis.Nonexpansive.CandidatePredictions",
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateDetectors",
+      "MathlibAnnex.Analysis.Nonexpansive.CandidateTreeTolerance",
+      "MathlibAnnex.Analysis.Nonexpansive.SwitchingTreeData"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.TreeTerminal": [
+      "MathlibAnnex.Analysis.Nonexpansive.TransmittedSubtreeErrors",
+      "MathlibAnnex.Analysis.Nonexpansive.TerminalSequence"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.TreeTolerance": [
+      "MathlibAnnex.Analysis.Nonexpansive.OrderedTree",
+      "MathlibAnnex.Analysis.Nonexpansive.SwitchingScalar"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.WeakAnalysis": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeakReduction",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakCompactDetector",
+      "MathlibAnnex.Analysis.Nonexpansive.Anchor",
+      "MathlibAnnex.Analysis.Nonexpansive.TerminalSequence"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.WeakBranchIntersection": [
+      "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariantData"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.WeakCommonTerminal": [
+      "MathlibAnnex.Analysis.Nonexpansive.CommonTerminal",
+      "MathlibAnnex.Analysis.Nonexpansive.TerminalSequence",
+      "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariantData"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.WeakCompactDetector": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeakDiametral"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.WeakCompactness": [
+      "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariantData"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.WeakDiametral": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeakNormalizedData"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.WeakMetric": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeakCompactness"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.WeakNestedConvexHull": [],
+    "MathlibAnnex.Analysis.Nonexpansive.WeakNormalizedData": [
+      "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariantData"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.WeakProperty": [
+      "MathlibAnnex.Analysis.Nonexpansive.GeometricFixedPoint"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.WeakReduction": [
+      "MathlibAnnex.Analysis.Nonexpansive.WeakNormalizedData",
+      "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariant",
+      "MathlibAnnex.Analysis.Nonexpansive.ScalarNormalization",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakMetric",
+      "MathlibAnnex.Analysis.Nonexpansive.DenseDifferences"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.WeakSelfMap": [
+      "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariantData"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.WeakSmallSlices": [
+      "MathlibAnnex.Analysis.Convex.Slice",
+      "MathlibAnnex.Analysis.Nonexpansive.WeakReduction"
+    ],
+    "MathlibAnnex.Analysis.Nonexpansive.WeightedDeficit": [],
+    "MathlibAnnex.Analysis.Nonexpansive.WeightedTree": [
+      "MathlibAnnex.Analysis.Nonexpansive.OrderedTree"
+    ],
+    "MathlibAnnex.Analysis.Normed.Module.Goldstine": [],
+    "MathlibAnnex.Analysis.Normed.Operator.WeakCompact": [
+      "MathlibAnnex.Analysis.LocallyConvex.FiniteApproximation",
+      "MathlibAnnex.Analysis.Normed.Module.Goldstine"
+    ]
+  },
+  "resolved_mathlibannex_import_closure": [
+    {
+      "bytes": 6170,
+      "module": "MathlibAnnex.Analysis.Convex.Slice",
+      "path": "MathlibAnnex/Analysis/Convex/Slice.lean",
+      "sha256": "0458531c3176dcecd7d7766726e1fd7ad3f8973b3b3cbdb00c2c489e101df532"
+    },
+    {
+      "bytes": 7699,
+      "module": "MathlibAnnex.Analysis.Convex.Tree.Basic",
+      "path": "MathlibAnnex/Analysis/Convex/Tree/Basic.lean",
+      "sha256": "31ac1983108fd40e5473940617da5793ae3935571541de88ab834f50b8d6f054"
+    },
+    {
+      "bytes": 4168,
+      "module": "MathlibAnnex.Analysis.Convex.Tree.Deficit",
+      "path": "MathlibAnnex/Analysis/Convex/Tree/Deficit.lean",
+      "sha256": "571f51b0d8636b3622972091d2f9381237cd547742dc63ba79f8dc4a90fe3115"
+    },
+    {
+      "bytes": 7684,
+      "module": "MathlibAnnex.Analysis.Convex.Tree.Slice",
+      "path": "MathlibAnnex/Analysis/Convex/Tree/Slice.lean",
+      "sha256": "202bc3ed3f4d874b30592199db0533fd048c299c6ddb8911aa8fc02351e18c8f"
+    },
+    {
+      "bytes": 10672,
+      "module": "MathlibAnnex.Analysis.LocallyConvex.FiniteApproximation",
+      "path": "MathlibAnnex/Analysis/LocallyConvex/FiniteApproximation.lean",
+      "sha256": "de774d22472a03f8aa7652ae9eb7f1b6d203b24b3e39e13983a01413087bd496"
+    },
+    {
+      "bytes": 6706,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.AdaptiveConvexPrefix",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/AdaptiveConvexPrefix.lean",
+      "sha256": "c80bd29391a35c1ffd30decb603bee26b8ccd117c02681e090031f7136317ad4"
+    },
+    {
+      "bytes": 7278,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.AdaptiveParentReturn",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/AdaptiveParentReturn.lean",
+      "sha256": "652c5fabf1dfa63417b99c2911640531a4d44d28ed231744ee5a324adc160af3"
+    },
+    {
+      "bytes": 4169,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.AdaptiveRun",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/AdaptiveRun.lean",
+      "sha256": "d81fe260cface273a7029afaee49024fb46982c666e0ce72c2a4224f42678a33"
+    },
+    {
+      "bytes": 6225,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.AdaptiveSelection",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/AdaptiveSelection.lean",
+      "sha256": "73ecc01f1a817771568f50221ea9aadae3ae1eb09af801d944411cf28517390d"
+    },
+    {
+      "bytes": 9901,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.Anchor",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/Anchor.lean",
+      "sha256": "b662cca2da235c3cabd66bf258efbb09227ce6fa31858bad5853dcb773be2ce9"
+    },
+    {
+      "bytes": 2812,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.AnchorAdaptiveSelection",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/AnchorAdaptiveSelection.lean",
+      "sha256": "3b875faffc0079d7d1237c87c39235ffbb16aafb3e781dc200575ab62793e6e9"
+    },
+    {
+      "bytes": 7872,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.BlockBefore",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/BlockBefore.lean",
+      "sha256": "ed5358e75a0a045f8f119f3dccc6aae639a4ee24dc38da86e5c03529fa0e79f4"
+    },
+    {
+      "bytes": 5150,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.BlockEstimates",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/BlockEstimates.lean",
+      "sha256": "365ad209c3df5392176e92f26fcfd6e38a24a7f318cb5733516f4a49c953dd9b"
+    },
+    {
+      "bytes": 5188,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.BlockResponse",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/BlockResponse.lean",
+      "sha256": "eee746b5e4fe86650dee104237a79350da63d27f8ced6f129c239156f0006db0"
+    },
+    {
+      "bytes": 5624,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.BranchContradiction",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/BranchContradiction.lean",
+      "sha256": "bb560f7cee61d7325d7f5986dc0cd004dd3f76a45485cf440ad9ff6558b20aab"
+    },
+    {
+      "bytes": 4772,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.Bruck",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/Bruck.lean",
+      "sha256": "1f07b3fc90193e587d52ddd35bd6eadc81d62247a6a0c85702baf7ad51b00a51"
+    },
+    {
+      "bytes": 8755,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.BruckAverage",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/BruckAverage.lean",
+      "sha256": "d0a27c62e8cd48fc1619e4ee617273136e13c39738f7a60bb2caab12f594c0f6"
+    },
+    {
+      "bytes": 3635,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.BruckFinite",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/BruckFinite.lean",
+      "sha256": "1d9ee8ee3f0e0b05ef02883246e8e9ea54f3e3d83783de1dbeff651af5b11d2b"
+    },
+    {
+      "bytes": 5374,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.BruckOrbit",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/BruckOrbit.lean",
+      "sha256": "362e70d92427871df03c9b960424344b6148d97583086e4e3514f81c6b8dcea0"
+    },
+    {
+      "bytes": 3836,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.BruckPrinciple",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/BruckPrinciple.lean",
+      "sha256": "1b15d4ee331b15385de0aa1f352cab4a5c55a209c59a92427497c6c41d4bee1e"
+    },
+    {
+      "bytes": 8964,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.BruckReduction",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/BruckReduction.lean",
+      "sha256": "7e919b4661b1efb2ca4dd01d54a9e1427ed6be004b8da052abc8887a04742243"
+    },
+    {
+      "bytes": 5810,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidateAncestors",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidateAncestors.lean",
+      "sha256": "767cd23f47ae2b2766a69e9fbf870dba1166556ad0c0c675e84567798b6ea228"
+    },
+    {
+      "bytes": 4401,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidateDetectors",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidateDetectors.lean",
+      "sha256": "20e153c9528c521d74666493544b291b704b421db68db9f1293da2058787296e"
+    },
+    {
+      "bytes": 8205,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidateLabels",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidateLabels.lean",
+      "sha256": "28dd86365c30835d6c142470f963218cc044790615fb411795824fc2261163a2"
+    },
+    {
+      "bytes": 8700,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidateLedger",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidateLedger.lean",
+      "sha256": "cd2928f901b089b99e0d4050f91fd5db80275b14a0137dd486196213467cd575"
+    },
+    {
+      "bytes": 12460,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidateLedgerJoin",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidateLedgerJoin.lean",
+      "sha256": "9e1c27b65eeb6d31317ed9e6b78f99b7c96d5667f3e1c103153ca096b999be1a"
+    },
+    {
+      "bytes": 7550,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidateLevel",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidateLevel.lean",
+      "sha256": "c994f8580cbaf2aedb9e16693e15ecb5a62bba4ed781cc85970eb4224dfe3e67"
+    },
+    {
+      "bytes": 11882,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidateLevelHistory",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidateLevelHistory.lean",
+      "sha256": "405c2c2680bf88aecb5bd1dad67cb1511a5c8972bdbb2a17a6916e7f960db25c"
+    },
+    {
+      "bytes": 6599,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidatePredictions",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidatePredictions.lean",
+      "sha256": "9ef59042b20a7b4f02c2099b36f5642b9281b7240a427271e58d4fd5cec666e3"
+    },
+    {
+      "bytes": 4282,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidatePreparation",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidatePreparation.lean",
+      "sha256": "ec611f427b6c15735507c173a3781f565b0a0cfce5dfe6c5a96d65fa6ebd261a"
+    },
+    {
+      "bytes": 6666,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidateRecords",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidateRecords.lean",
+      "sha256": "1a6ef75af832dcbfdd8bb5c53d38dd1a247b77d5244e4aff00e48b4c2c11d523"
+    },
+    {
+      "bytes": 6559,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidateSelection",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidateSelection.lean",
+      "sha256": "ed70517c297106c45bb7d0e1fa07cd37f58b24b6ea70e831e8be9321c6207be2"
+    },
+    {
+      "bytes": 8600,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidateStages",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidateStages.lean",
+      "sha256": "40e5fce73dd1bc778d8d9a90a7d8622f8d8f892a0ffcdc3aa79372bb9dc527d8"
+    },
+    {
+      "bytes": 2565,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidateThreshold",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidateThreshold.lean",
+      "sha256": "23e4eeddc60df5b64fa69cb9a90b15b114e136f2f4dc785595c10cbb7751c97c"
+    },
+    {
+      "bytes": 2823,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidateTolerance",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidateTolerance.lean",
+      "sha256": "f45fb121672eeaeb745ab65020ee45a0d2305832ddda60233a28bd9f2326cbda"
+    },
+    {
+      "bytes": 2397,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CandidateTreeTolerance",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CandidateTreeTolerance.lean",
+      "sha256": "95ea508ab082ae2de41e44686ec6b158557372a47eb0cf45e1b088d438798aba"
+    },
+    {
+      "bytes": 2643,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CommonTerminal",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CommonTerminal.lean",
+      "sha256": "05c5de4c261254d750b08bee6406d18e219ad879496bb8bd8a9e3af15ad242c8"
+    },
+    {
+      "bytes": 2682,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.Commuting",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/Commuting.lean",
+      "sha256": "3f541f1bc39748a8112525b3a42f274c9714ab6bd2485cf297690eaaba4cd6ae"
+    },
+    {
+      "bytes": 1563,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CompactDetector",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CompactDetector.lean",
+      "sha256": "5ddd99a8b78edfec1e6f1c6a51c61e0f87e76bbc493bc349c98f6bbfce9d453c"
+    },
+    {
+      "bytes": 7403,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.CompactMapSemigroup",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/CompactMapSemigroup.lean",
+      "sha256": "7ac3df56428e7433ab4bf4ae16e1ead7f2816c0623f6074b3fde923af62cacaf"
+    },
+    {
+      "bytes": 1489,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.Definitions",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/Definitions.lean",
+      "sha256": "690c67d02f9ba2620b0980125c9bea76341216fc3f918c29ad9b382cf7a53cd7"
+    },
+    {
+      "bytes": 3216,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.DenseDifferences",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/DenseDifferences.lean",
+      "sha256": "46c3e450a97f6ea1b0f2a55852337329560c630397e1c2d0c5a03974737f74ab"
+    },
+    {
+      "bytes": 1286,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.Diametral",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/Diametral.lean",
+      "sha256": "bd1aa1d88fafffcb708d82fee179e023e9b69740e6511dd30339ad73065d60d8"
+    },
+    {
+      "bytes": 5887,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.FeasibleBranch",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/FeasibleBranch.lean",
+      "sha256": "44880053daf70fa6f12eab231161883d5262e1885015cad9daa6acffac626934"
+    },
+    {
+      "bytes": 3714,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.FinitePrefixEmbedding",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/FinitePrefixEmbedding.lean",
+      "sha256": "98deee028120f08caf8d38318eb2f98ff72e3421b92cf7da0223672be7221183"
+    },
+    {
+      "bytes": 4217,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.FiniteWitness",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/FiniteWitness.lean",
+      "sha256": "32628f3e36592c25466c605482d8cee9ceffa2f00176faa40c3cb77277860ce0"
+    },
+    {
+      "bytes": 6543,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.FrontierFromGroups",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/FrontierFromGroups.lean",
+      "sha256": "8f30775576d891c0da056a485252dd45cefdbda32b6b36f2e8e1c63c751708dc"
+    },
+    {
+      "bytes": 8120,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.FrontierTower",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/FrontierTower.lean",
+      "sha256": "d4e99f1d6ba9d1ac3f72bf8b90f4a40ce62f5059c909fb2bf729848493fdebc6"
+    },
+    {
+      "bytes": 17961,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.FullCandidateHistory",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/FullCandidateHistory.lean",
+      "sha256": "d1808e4c6baee23b5bdfddd353d548662a1262c187a8a16cdc0e881d7e9411e4"
+    },
+    {
+      "bytes": 8562,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.FullCandidateWeights",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/FullCandidateWeights.lean",
+      "sha256": "6202264af08014245a1c56684c5b20da7b575979cfa30ce1d7c37cea0a580c62"
+    },
+    {
+      "bytes": 3048,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.FunctionalVanishing",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/FunctionalVanishing.lean",
+      "sha256": "fa3df2ba00fc994c7c13124e2a11affb157dd8c6f51de255a2267d96fd75646f"
+    },
+    {
+      "bytes": 12288,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.GeneratedMaps",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/GeneratedMaps.lean",
+      "sha256": "9792a59c0dacafebf879a2b91b5c7669826ff2181d2c08c6e4187d9a405cbdec"
+    },
+    {
+      "bytes": 6175,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.GeometricFixedPoint",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/GeometricFixedPoint.lean",
+      "sha256": "abdf83b6ae2b258e2137e274c97a027904aafabd1d9f9cafe9238464d7da51e8"
+    },
+    {
+      "bytes": 4255,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.GlobalCandidateOrdinals",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/GlobalCandidateOrdinals.lean",
+      "sha256": "42bff6effd5377c0d4836643d44a19c5ce3a0e5d02f7094755a99eae8f1e7ed9"
+    },
+    {
+      "bytes": 3085,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.LedgerPredictionLimits",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/LedgerPredictionLimits.lean",
+      "sha256": "b1c9b0d7272e60874bae5dd872821d8cee898338fcf3145e4330d2ff3c24a5e7"
+    },
+    {
+      "bytes": 3591,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.LevelVanishing",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/LevelVanishing.lean",
+      "sha256": "55962880ebabaf1cf180775cfc49d7340b4a64fe2c3fec794ce4dfbb0a5a9492"
+    },
+    {
+      "bytes": 2895,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.ListRunPrefix",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/ListRunPrefix.lean",
+      "sha256": "3c540b15ebfca5903b667fa514c975dfbcec1d619341772b20c52ce0515f6f52"
+    },
+    {
+      "bytes": 5373,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariant",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/MinimalInvariant.lean",
+      "sha256": "9799501734bed18651ac3536d80dc8732532e77b1ef7477ec606ac6960437960"
+    },
+    {
+      "bytes": 4725,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.MinimalInvariantData",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/MinimalInvariantData.lean",
+      "sha256": "9ed4285b8f2f74e70b7b14b56368e0d7711deb36e27ba1b4825a654ffc0dfbb6"
+    },
+    {
+      "bytes": 10496,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.NonnegativeComparison",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/NonnegativeComparison.lean",
+      "sha256": "8ee4939ed94167ba48efb4d711a404157aa32e0535aa593983d7d14187d35a06"
+    },
+    {
+      "bytes": 17042,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.NonnegativeTreeProducer",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/NonnegativeTreeProducer.lean",
+      "sha256": "1cace33539da414faa18d4ca8961acb56ea0347e31b32c8f30f51ed2ff6ba0a3"
+    },
+    {
+      "bytes": 2090,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.NormalizedContradiction",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/NormalizedContradiction.lean",
+      "sha256": "7f10dbd6eb3f4e2d478748579e3cd9bad3a0a1eb7e11b2a6424628f45b557509"
+    },
+    {
+      "bytes": 10137,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.OrderedGroupConcat",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/OrderedGroupConcat.lean",
+      "sha256": "5dfba6078bc8d38e9399c1f19cf6ebbb49cc86a956e9dac63dd71cf4b10b181a"
+    },
+    {
+      "bytes": 5144,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.OrderedTree",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/OrderedTree.lean",
+      "sha256": "de189b9dd691a03de06e712a161c83935a87ea1a3ef2185cc687db80b28d7d71"
+    },
+    {
+      "bytes": 6958,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.OrderedTreeIntervals",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/OrderedTreeIntervals.lean",
+      "sha256": "7776a1298efb997c4b4ff9128e9525c183d6e15f846f122e4beabcc2d403b804"
+    },
+    {
+      "bytes": 2443,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.OriginalNorm",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/OriginalNorm.lean",
+      "sha256": "62c96f5a46356a31e17556cbc20e57450eec72bc2827518f7e84c96bb3d1744a"
+    },
+    {
+      "bytes": 5784,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.ParentReturnHistory",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/ParentReturnHistory.lean",
+      "sha256": "543136797e14e08b9f6713787204cd435ba0985e0c3071d0f852d2b27ff7bafc"
+    },
+    {
+      "bytes": 6233,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.PointwiseWeakApproximation",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/PointwiseWeakApproximation.lean",
+      "sha256": "8636fa7ca3b8ead47c54ae22b7c07aece3df2dd968f09098f367a654a9d1a4b4"
+    },
+    {
+      "bytes": 4200,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.PositiveParentReturn",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/PositiveParentReturn.lean",
+      "sha256": "3fc171988f63aa70f9a07f262f25e6ca002c47c9b4be25a0073a7d6c721d27f7"
+    },
+    {
+      "bytes": 12958,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.PredictionCompact",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/PredictionCompact.lean",
+      "sha256": "b87206d9c1727511a5cf243ae5be78ba2e87cad6995ae9d5d9213bba657ee37b"
+    },
+    {
+      "bytes": 3041,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.PredictionCutoff",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/PredictionCutoff.lean",
+      "sha256": "f0b0d2b10cf11e0c31c2b69fd9882b0d3a28adb196484a5a08f6b3247b0ab2d9"
+    },
+    {
+      "bytes": 9926,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.PredictionOutputs",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/PredictionOutputs.lean",
+      "sha256": "96db0a90c49bf098dbc1fa8b91e98d3a85b6067430505fa6e41c9fe700bc50b9"
+    },
+    {
+      "bytes": 11589,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.PrefixPredictionOutputs",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/PrefixPredictionOutputs.lean",
+      "sha256": "f109d06b2dfcccbce50539c8200e751473314e2bd5015d5f03496fd35eff4434"
+    },
+    {
+      "bytes": 7600,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.PrefixPredictionReindex",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/PrefixPredictionReindex.lean",
+      "sha256": "40601cedd02dfc1e1be79c5e59f87fba7665542326011fae7162e9a7b9e5dcc8"
+    },
+    {
+      "bytes": 2352,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.Reduction",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/Reduction.lean",
+      "sha256": "c4b88c103e2c6f2ade2285c0e5da7cd01e371e98f75c5084191448fc329f4d01"
+    },
+    {
+      "bytes": 3423,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.ReflexiveFixedPoint",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/ReflexiveFixedPoint.lean",
+      "sha256": "404e1f670359d8d18886210e7b1283020af917157a50641779dd9c71b74ca33e"
+    },
+    {
+      "bytes": 1744,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.ReflexiveSmallSlices",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/ReflexiveSmallSlices.lean",
+      "sha256": "a34eb52cadb8e41ae81f94de48dfe2d4ddc9ab4e5a1e663b9c1bca72b681963a"
+    },
+    {
+      "bytes": 1937,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.Reflexivity",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/Reflexivity.lean",
+      "sha256": "d329b4b1ecfcfa6262e324903fd0d59b54778e69fd730fe082f3dbcd5d9067bb"
+    },
+    {
+      "bytes": 11687,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.Resolvents",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/Resolvents.lean",
+      "sha256": "f81a4cdb8f285cace60f435c5aa20939e9d7ba5241bd40d8de29ed0d8b7c4717"
+    },
+    {
+      "bytes": 2114,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.ResponseBounds",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/ResponseBounds.lean",
+      "sha256": "cd68f066e897aca97969765fc36972dc992cfd954b3a0f4c516b0cfcba905a2f"
+    },
+    {
+      "bytes": 12458,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.ResponseLimit",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/ResponseLimit.lean",
+      "sha256": "16ca8ea5c893a0ba136b1bf9f15a9bf99803ac6c968cf3b4f5b193a3b69274b8"
+    },
+    {
+      "bytes": 6861,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.ResponseRestriction",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/ResponseRestriction.lean",
+      "sha256": "5a892086c4aec9acdfabd885635875d4529b0ac74e99fc934adf09fdecf12ad2"
+    },
+    {
+      "bytes": 7040,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.ScalarNormalization",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/ScalarNormalization.lean",
+      "sha256": "831a11d4cc52eaec26fe0c2634824b2213f20224b62cd0d0c2400c296a784801"
+    },
+    {
+      "bytes": 4777,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.SeparableInvariant",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/SeparableInvariant.lean",
+      "sha256": "b659f198a9e9548ae97bdabfb5f7a10a6eb94bcedd543540d159fa55ee891fde"
+    },
+    {
+      "bytes": 4629,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.SequentialHistory",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/SequentialHistory.lean",
+      "sha256": "27fccb10dfb85a8724d9fd427051d22ad01724c760d08deecaa7b78656081e13"
+    },
+    {
+      "bytes": 3959,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.SimultaneousEstimates",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/SimultaneousEstimates.lean",
+      "sha256": "24d87e302f921a7cc0599e4baec19ab46e9d72d6c494b110c8d6e0b528a2eed0"
+    },
+    {
+      "bytes": 5846,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.SubtreeErrors",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/SubtreeErrors.lean",
+      "sha256": "d61bb479a1158b2ad7d229621e97fc0514cede356f224d513160cefe1ab2914d"
+    },
+    {
+      "bytes": 6178,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.SubtreeEvaluation",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/SubtreeEvaluation.lean",
+      "sha256": "611d1e867edf7ccf802287ea77e0f6ac26e344fc1c96b0bc6b39656519fb60a4"
+    },
+    {
+      "bytes": 5644,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.SwitchingBlocks",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/SwitchingBlocks.lean",
+      "sha256": "92ab2b1f3548be865885f7dcafb1a79c6868185b4758bde173be42da00795708"
+    },
+    {
+      "bytes": 3592,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.SwitchingNorm",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/SwitchingNorm.lean",
+      "sha256": "dc4b718cf7ffc5e8b6f1fb1e603fc974e1b9b62cd25d62d7d809476d18315da6"
+    },
+    {
+      "bytes": 6372,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.SwitchingScalar",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/SwitchingScalar.lean",
+      "sha256": "181c70e02ae3f8b9fe0f9dcb187c76425fbc23b60115af40cabc64e6681a354c"
+    },
+    {
+      "bytes": 5848,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.SwitchingStates",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/SwitchingStates.lean",
+      "sha256": "258982e574a974d3fc6add90d4e8f7f700e0b51aaedadc48017d54534784e748"
+    },
+    {
+      "bytes": 4601,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.SwitchingTreeData",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/SwitchingTreeData.lean",
+      "sha256": "841b9e47fc4079576283f8b1826f0b615ae7e7eb39f88a4bde708891e045ed17"
+    },
+    {
+      "bytes": 6249,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.TailMapSemigroup",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/TailMapSemigroup.lean",
+      "sha256": "71ae3dcbc4ad21c290f60d7fdaf0e1b1c741af697dba3bafe3c15068e9098763"
+    },
+    {
+      "bytes": 7584,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.TailMaps",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/TailMaps.lean",
+      "sha256": "1265073b7d378c9a4c33526aee0661d4333b00d71073045195e60599ec3547fb"
+    },
+    {
+      "bytes": 6812,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.TerminalSequence",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/TerminalSequence.lean",
+      "sha256": "1eb6c1984f986d8d2c2d827a68aa2d6aff9201480cd175d5b0f664455bafdfd7"
+    },
+    {
+      "bytes": 14110,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.TransmittedSubtreeErrors",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/TransmittedSubtreeErrors.lean",
+      "sha256": "e528ab27ae46f7f05aef94e536351e19158a85d0c40111798f8e18096b6b32ed"
+    },
+    {
+      "bytes": 5462,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.TreeBudget",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/TreeBudget.lean",
+      "sha256": "f7f13f8d6a07b710617013391815b697ea538b66527c2eac043a458e64fb3faa"
+    },
+    {
+      "bytes": 7681,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.TreeEvaluation",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/TreeEvaluation.lean",
+      "sha256": "e2e95bce5a6755218418fcb50d8030041dd9e1c5455c16bc39745a58f09bbc43"
+    },
+    {
+      "bytes": 7761,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.TreeFiniteWitness",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/TreeFiniteWitness.lean",
+      "sha256": "d3cf77ecef3c021c692df1aada6c9dbff7ef53c5e6b673f8618e0cc3e0fee514"
+    },
+    {
+      "bytes": 6192,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.TreeFrontier",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/TreeFrontier.lean",
+      "sha256": "074a0132d0bab587d4a916c98085149d19f312e3d9c40af45402af186d001b0f"
+    },
+    {
+      "bytes": 3456,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.TreeProducer",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/TreeProducer.lean",
+      "sha256": "887d1627be3968f2a6214a82c34f0b305f13ce2f018df0c057087ef7a7040fa9"
+    },
+    {
+      "bytes": 2746,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.TreeTerminal",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/TreeTerminal.lean",
+      "sha256": "01e4157b3c6edabdc476b3cbab2fe140e9a136e1a5fa8648c3b6149a5141a55c"
+    },
+    {
+      "bytes": 8131,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.TreeTolerance",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/TreeTolerance.lean",
+      "sha256": "8f402dae09cae2e5f6f796a8344db5feb8bdb9694ae1c866cb6258a5e83a435e"
+    },
+    {
+      "bytes": 5601,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeakAnalysis",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeakAnalysis.lean",
+      "sha256": "7cd0c5cbd9cbf6aa1ff4acd095cf3d7bfd8911b68068e4b7e4ba97e9784c15f6"
+    },
+    {
+      "bytes": 2491,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeakBranchIntersection",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeakBranchIntersection.lean",
+      "sha256": "d6b18cbf8c6a22a064df1daa2ba7ceeafcebed701695aa1a152c954e0e6d7dd3"
+    },
+    {
+      "bytes": 3799,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeakCommonTerminal",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeakCommonTerminal.lean",
+      "sha256": "bf8f41e1da6f7a87880edaf31a4583e67b7d18984e4473c721c43a6bd11e99a9"
+    },
+    {
+      "bytes": 6131,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeakCompactDetector",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeakCompactDetector.lean",
+      "sha256": "29017fbc62a1177ba0c66fe787eb098a9eee5a4bd50e98ba6b6cca4e270ecbea"
+    },
+    {
+      "bytes": 8152,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeakCompactness",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeakCompactness.lean",
+      "sha256": "127bb1f57f2b70004b71b95e76df93675f471e43e6c10e0d7cee9edf3a55b85d"
+    },
+    {
+      "bytes": 9434,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeakDiametral",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeakDiametral.lean",
+      "sha256": "32046efaf6a2d49b88a252508183002d6479e24457b759fea0a00678120a49d2"
+    },
+    {
+      "bytes": 6445,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeakMetric",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeakMetric.lean",
+      "sha256": "21bdff5467cd84c372611dc86a4857a5a3408d554756d934c3e357e532a14517"
+    },
+    {
+      "bytes": 5699,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeakNestedConvexHull",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeakNestedConvexHull.lean",
+      "sha256": "1d6fff4f5665cfc482093cc7c5da6e7996f25208e0bc82fcfe973c9b23fb5a4e"
+    },
+    {
+      "bytes": 2706,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeakNormalizedData",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeakNormalizedData.lean",
+      "sha256": "f67ff56f52721763b6a2ed13dc8516d5f45cdfd609bad7f4345c8ec65ac27ee4"
+    },
+    {
+      "bytes": 2461,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeakProperty",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeakProperty.lean",
+      "sha256": "30c887207af167f1467918ee80a328e9e62de35daeb0a8124855281c4fdc99b8"
+    },
+    {
+      "bytes": 9406,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeakReduction",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeakReduction.lean",
+      "sha256": "6d999ae5104b1a98c1f600b77a159ae75a172c08f7f46662a23b69f981146e50"
+    },
+    {
+      "bytes": 4350,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeakSelfMap",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeakSelfMap.lean",
+      "sha256": "0dacf19d0c88d169b249d36b384d8425ffbdf6bbd6b0523764a1b0b24ef80b76"
+    },
+    {
+      "bytes": 10433,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeakSmallSlices",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeakSmallSlices.lean",
+      "sha256": "3422fab0c84b4d18907d2a6670e21cf61ef52dc0f6dbd9bbbe9e95f9c546eaf2"
+    },
+    {
+      "bytes": 6195,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeightedDeficit",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeightedDeficit.lean",
+      "sha256": "a90334070ca35d9542a2b928075025df5cf8b11525aa20311df4f529993af4c8"
+    },
+    {
+      "bytes": 7434,
+      "module": "MathlibAnnex.Analysis.Nonexpansive.WeightedTree",
+      "path": "MathlibAnnex/Analysis/Nonexpansive/WeightedTree.lean",
+      "sha256": "5b06eea5a3b4c54a6f3207ee53f6921d87c3b925896e882e9f4859e7031e7315"
+    },
+    {
+      "bytes": 7544,
+      "module": "MathlibAnnex.Analysis.Normed.Module.Goldstine",
+      "path": "MathlibAnnex/Analysis/Normed/Module/Goldstine.lean",
+      "sha256": "e20eebdf0dd683c4ae47d5cdbf774466dbc51f970d11fb41169e6461d1a7ae89"
+    },
+    {
+      "bytes": 13336,
+      "module": "MathlibAnnex.Analysis.Normed.Operator.WeakCompact",
+      "path": "MathlibAnnex/Analysis/Normed/Operator/WeakCompact.lean",
+      "sha256": "425d4c7512ed33a678c4d0014bcc4b5b7fa10efbf6eebf9b9d350d4fbb788037"
+    }
+  ],
+  "schema_revision": 3,
+  "source_admission": "ACCEPTED_SOURCE_D_PRIVATE_NATIVE",
+  "source_module_count": 121,
+  "source_permission": "docs/releases/v0.8.0-source-permission.md"
+}

@@ -1,0 +1,37 @@
+import MathlibAnnex.Analysis.CStarAlgebra.Bidual.PositiveSupport
+import MathlibAnnex.Analysis.CStarAlgebra.Bidual.ProjectionLattice
+import MathlibAnnex.Analysis.CStarAlgebra.Commutative.NonUnitalSecondClosure
+import MathlibAnnex.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.ProjectionCompression
+import MathlibAnnex.Analysis.CStarAlgebra.FacialStructure.ExtremeFilter
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.ClosedLeftIdealTransport
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.CoefficientSpectralApproximation
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.CoefficientSpectralTransport
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.CompleteInvariant
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.ContinuousMatrixAnalyticObstruction
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.FiniteCStarJoinClassification
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.FiniteClassifiedGroup
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.FiniteSpectralMultiplier
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.M2ClosureIndependence
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.M2ContinuousAutomorphismGroup
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.M2FaceCounterexample
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.M2GrassmannianAnalytic
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.M2HadamardWitness
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.M2MeetTransforms
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.M2SingularValues
+import MathlibAnnex.Analysis.CStarAlgebra.GeometricStructure.QClopenSpan
+import MathlibAnnex.Analysis.CStarAlgebra.Ideal.LeftWeakStarClosure
+import MathlibAnnex.Analysis.CStarAlgebra.Multiplier.OriginalSupport
+import MathlibAnnex.Analysis.CStarAlgebra.Multiplier.QuadraticCriterion
+import MathlibAnnex.Analysis.CStarAlgebra.Representation.OperatorProductSpectralContinuity
+import MathlibAnnex.Analysis.Normed.GeometricStructure.FaceClosures
+import MathlibAnnex.Analysis.Normed.GeometricStructure.FiniteClosure
+import MathlibAnnex.Topology.ClosureSpace.TransformUnion
+
+/-!
+# Maximal faces of unit balls in C*-algebras
+
+Two closure operators on the unit-scalar orbits of maximal proper faces
+characterize nonzero complex C*-algebras up to surjective complex-linear
+isometry. The classification uses one bijection preserving both operators.
+This entry also covers the lifting problem for a prescribed bijection.
+-/

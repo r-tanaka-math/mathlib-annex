@@ -1,5 +1,5 @@
 {
-  "candidate_package_version": "0.7.0",
+  "candidate_package_version": "0.8.0",
   "compiled_axiom_policy": {
     "allowlist": [
       "Classical.choice",
@@ -10,13 +10,13 @@
     "root": "MathlibAnnex"
   },
   "current_qualification": {
-    "commit": "3c2972cc37ae93ef82f302e570926e2d6d4ea593",
-    "tree": "4f2e52d320b44c292ebef417b289ee6782aa699c",
-    "run": 47503974874,
     "attempt": 1,
-    "job": 145624005409,
-    "receipt_sha256": "9ca8a79950529e40821a724741ce9686c33f15cfec1e5245300b3811c6de1998",
-    "state": "OWNER_FINAL_PASS"
+    "commit": "ec1efc39b27a27eedee9f236d4d914297e99d0fb",
+    "job": 156005486984,
+    "receipt_sha256": "61461f9a5f1195933ea0bc7ca7036bc3f1d58698ab0fcddbb289c9a4333e12b4",
+    "run": 50559153890,
+    "state": "OWNER_FINAL_PASS",
+    "tree": "ef0e62bd6ca0d0dfccbdd1790a4d5cf43d074a69"
   },
   "dependency_lock": {
     "bytes": 3163,
@@ -60,10 +60,10 @@
   "formalization_source_state": "QUALIFIED_SOURCE_METADATA_PROJECTION",
   "lean_toolchain": "leanprover/lean4:v4.35.0",
   "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
-  "package_version": "0.7.0",
+  "package_version": "0.8.0",
   "project_slug": "convex-boundary-rigidity",
   "publication_state": "PREPARED_FOR_EXACT_OWNER_DECISION",
-  "qualified_internal_version": "0.7.0",
+  "qualified_internal_version": "0.8.0",
   "record_type": "MATHLIBANNEX_PROJECT_SOURCE_MANIFEST",
   "resolved_closure_digest": "784e01971c08b0657d3d5f1aaa2ff7420fe3eda2430a6f8ecdb10115c95793d6",
   "resolved_import_edges": {
@@ -746,7 +746,7 @@
     }
   ],
   "schema_revision": 3,
-  "source_admission": "ACCEPTED_SOURCE_S_PRIVATE_NATIVE",
+  "source_admission": "ACCEPTED_SOURCE_D_PRIVATE_NATIVE",
   "source_module_count": 72,
-  "source_permission": "docs/releases/v0.7.0-source-permission.md"
+  "source_permission": "docs/releases/v0.8.0-source-permission.md"
 }

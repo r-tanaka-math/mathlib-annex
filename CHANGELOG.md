@@ -1,8 +1,14 @@
 # Changelog
 
+## v0.8.0 — Nonexpansive fixed points and maximal faces
+
+- [NonexpansiveFixedPoints](MathlibAnnex/Projects/NonexpansiveFixedPoints.lean) gives a geometric fixed-point theorem on nonempty weakly compact convex sets, two proofs for reflexive spaces and a common fixed-point retraction for commuting families.
+- [MaximalFacesOfCStarAlgebras](MathlibAnnex/Projects/MaximalFacesOfCStarAlgebras.lean) characterizes nonzero complex C*-algebras up to complex-linear isometry by two closure operators on phase orbits of maximal faces. It also treats lifts of specified maps and gives a counterexample in a direct sum of matrix algebras.
+- All ten earlier project entries remain available. Lean and Mathlib retain the v0.7.0 pins. See the [checks and precise scope](VERIFICATION.md) and the [source permission scope](docs/releases/v0.8.0-source-permission.md).
+
 ## v0.7.0 — Convex boundary rigidity
 
-Adds the ConvexBoundaryRigidity Project and 24 modules. A surjective boundary isometry of compact convex bodies extends pointwise to a unique surjective affine isometry carrying one body onto the other. The library retains the existing Sphere and Mankiewicz interfaces. The qualification covers 53 exact API types and 229 consumer examples. See the [qualification and manuscript coverage](VERIFICATION.md).
+Adds the ConvexBoundaryRigidity Project and 24 modules. A surjective boundary isometry of compact convex bodies extends pointwise to a unique surjective affine isometry carrying one body onto the other. The library retains the existing Sphere and Mankiewicz interfaces. The qualification covers 53 exact API types and 229 consumer examples. See the [qualification and manuscript coverage](https://github.com/r-tanaka-math/mathlib-annex/blob/a8f323383f45e9f15b989a7d9d5cf1404b6c4fdc/VERIFICATION.md).
 
 ## v0.6.2 — Glimm–Sakai and von Neumann type decomposition
 
@@ -15,7 +21,7 @@ The qualified internal version was 0.7.0. Version-only and metadata-only
 successors preserve the qualified Lean bytes and locked build semantics.
 The exact new-contribution Apache-2.0 grant and regular private source admission
 are recorded separately from the publication-event record in the release assets.
-See [Verification](VERIFICATION.md) and the [exact source permission](docs/releases/v0.6.2-source-permission.md).
+See [Verification](https://github.com/r-tanaka-math/mathlib-annex/blob/e2ef0930c9f036f67f2a9d831f4e74fc0af102ae/VERIFICATION.md) and the [exact source permission](docs/releases/v0.6.2-source-permission.md).
 
 ## v0.6.1 — Naimark and von Neumann algebras
 

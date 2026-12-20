@@ -1,63 +1,73 @@
 {
   "current_qualification": {
-    "commit": "3c2972cc37ae93ef82f302e570926e2d6d4ea593",
-    "tree": "4f2e52d320b44c292ebef417b289ee6782aa699c",
-    "run": 47503974874,
     "attempt": 1,
-    "job": 145624005409,
-    "receipt_sha256": "9ca8a79950529e40821a724741ce9686c33f15cfec1e5245300b3811c6de1998",
-    "state": "OWNER_FINAL_PASS"
+    "commit": "ec1efc39b27a27eedee9f236d4d914297e99d0fb",
+    "job": 156005486984,
+    "receipt_sha256": "61461f9a5f1195933ea0bc7ca7036bc3f1d58698ab0fcddbb289c9a4333e12b4",
+    "run": 50559153890,
+    "state": "OWNER_FINAL_PASS",
+    "tree": "ef0e62bd6ca0d0dfccbdd1790a4d5cf43d074a69"
   },
   "projects": [
     {
       "bytes": 34461,
       "path": "docs/projects/convex-boundary-rigidity.json",
-      "sha256": "38d3f56051aaf681afd10886d17e0868131cdbf7bc11fb45022aed9ea5520fa8"
+      "sha256": "7c569c852ace1ae694a55b5626d08229e7475444c74f8373ba157ba9444865a9"
     },
     {
       "bytes": 229476,
       "path": "docs/projects/geometric-structure-spaces.json",
-      "sha256": "7cb6999b0ad759008413948a3c8109ffd5d25abdb1bb8b1eb0a2f501f0a80351"
+      "sha256": "c7b6d28a1edce68d958803de50edd4f779c2560e128c0733b7229342e28d9fe3"
     },
     {
       "bytes": 202601,
       "path": "docs/projects/glimm-sakai.json",
-      "sha256": "b9a08782f40694433c938c630375a14c54175ffe2a5ed65db8b919fe67c11fce"
+      "sha256": "8015ae6fd7c241f9de71b0ea3c7a9ab0dbb169e0618e4481df1317ab97b7578a"
     },
     {
       "bytes": 66878,
       "path": "docs/projects/lipschitz-homeomorphic-banach-spaces.json",
-      "sha256": "cd8f4ec98b30a72adf9786f709624fbcd0ee349f52a4e1c7e4704e226a18cb64"
+      "sha256": "ce51c2a935c19af3cd17ab12b344e9c23141fb83d1cab3d1d8790c6a65da61b7"
     },
     {
       "bytes": 4739,
       "path": "docs/projects/mankiewicz.json",
-      "sha256": "9e5adde8704d97629312fde0bba7814594eeeaf6c397de1dd24b172f951211a9"
+      "sha256": "cff201752d857707cd4cd4a7f43bdbf4cd673aa33abd8deb81b0f798c39ec870"
+    },
+    {
+      "bytes": 336598,
+      "path": "docs/projects/maximal-faces-of-cstar-algebras.json",
+      "sha256": "7fc7543da07b490cfb205bfbd268e503e499b82434f6e4a02e2d54206f1da468"
     },
     {
       "bytes": 172800,
       "path": "docs/projects/naimark.json",
-      "sha256": "62d0e0fe036ec35026eab92ce4cee49bb981d414bc5b895a094a355f23f5b064"
+      "sha256": "4c45a59fee5b9eac8f7b3cdc744cc13f1888a8e130bea5ebb0117e3f25dd5130"
+    },
+    {
+      "bytes": 54928,
+      "path": "docs/projects/nonexpansive-fixed-points.json",
+      "sha256": "5f82a8c6dbee658525d9006bfb7b71baec783fa4cfec81d99e9d076ae5ca7560"
     },
     {
       "bytes": 109095,
       "path": "docs/projects/pure-state-homogeneity.json",
-      "sha256": "c605e1f4b8b87ffeac5b3ce5c3f42a2e3f022c27c3490b19bd28d271c9a17b45"
+      "sha256": "55e2c05fa0001dc7f16867f140d7777a403feb24ddbab5ca8d58e5b137e12e2b"
     },
     {
       "bytes": 35360,
       "path": "docs/projects/rosenberg.json",
-      "sha256": "3efff5d710cba2f58737f0e0f9b79416db9fa61435bce06135539dff6b213e26"
+      "sha256": "cda7fe1284ba9a123de9f344b8a45394cf6ab43568b429f091a784a26f33b04a"
     },
     {
       "bytes": 22999,
       "path": "docs/projects/sphere-rigidity.json",
-      "sha256": "0631a2adaa5ca521fd5eefe600cd61c5a55fc6185e3c49ffe4e09732fa1d04ea"
+      "sha256": "2bfd39de7d811324b5a635ec84021f5da8784f3b8fdbf65c60e18529d3f9e9e0"
     },
     {
       "bytes": 65174,
       "path": "docs/projects/von-neumann-type-decomposition.json",
-      "sha256": "55ce1335446ca14d20376cddfa68fa2a3b5921b58fde3faa613ef7e96d983641"
+      "sha256": "e4240393b2544e1707622fed54a14dacdf1058276225dad2ae8861accc838b7a"
     }
   ],
   "record_type": "MATHLIBANNEX_PROJECT_SOURCE_MANIFESTS"
